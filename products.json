@@ -4275,5 +4275,45 @@
       "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_c58d0769.jpg"
     ],
     "created_at": "2026-11-28 13:08:54.172460"
+  },
+  {
+    "id": 572,
+    "category_id": 2,
+    "brand": "cp_company",
+    "name": "Куртка C.P. Company Garment Dyed Flatt Nylon",
+    "description": "Очень классный, приятный и красивый материал, приятный цвет. Внутри на сеточке. Спереди есть множество карманов, и вышитый логотип. Размер по бирке: M. Состояние: Отличное, без нюансов, есть царапины на линзах. Оригинал.",
+    "price_byn": 900.0,
+    "prices": {
+      "BYN": 900.0,
+      "RUB": 25800,
+      "USD": 337,
+      "product_type": "stock",
+      "size_stock": {
+        "M-L": 1
+      },
+      "condition": "Отличное",
+      "tag_size": "M",
+      "actual_size_raw": "M-L",
+      "extra_photos_url": "https://t.me/mestniystore/12981"
+    },
+    "sizes": [
+      "M-L"
+    ],
+    "size_stock": {
+      "M-L": 1
+    },
+    "stock": 1,
+    "product_type": "stock",
+    "section": "stock",
+    "condition": "Отличное",
+    "extra_photos_url": "https://t.me/mestniystore/12981",
+    "images": [
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_ebbb4f35.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_cd4a6f96.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_520d3d9d.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_4d1489c5.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_daaa417f.jpg"
+    ],
+    "created_at": "2026-11-28 16:35:44.564742"
   }
 ]
