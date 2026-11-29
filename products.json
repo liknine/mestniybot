@@ -4355,5 +4355,45 @@
       "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_6c2c1b15.jpg"
     ],
     "created_at": "2026-11-29 11:41:02.934667"
+  },
+  {
+    "id": 576,
+    "category_id": 2,
+    "brand": "cp_company",
+    "name": "Куртка C.P. Company GD Shell Goggle",
+    "description": "Очень классный, приятный и красивый материал, приятный цвет. Двойной капюшон, который изнутри - нейлоновый, элемент где расположены линзы тоже нейлоновый. Размер по бирке: 54. Состояние: Отличное, без нюансов, есть царапинки на линзах. Оригинал.",
+    "price_byn": 800.0,
+    "prices": {
+      "BYN": 800.0,
+      "RUB": 23000,
+      "USD": 299,
+      "product_type": "stock",
+      "size_stock": {
+        "L-XL": 1
+      },
+      "condition": "Отличное",
+      "tag_size": "54",
+      "actual_size_raw": "L-XL",
+      "extra_photos_url": "https://t.me/mestniystore/13006"
+    },
+    "sizes": [
+      "L-XL"
+    ],
+    "size_stock": {
+      "L-XL": 1
+    },
+    "stock": 1,
+    "product_type": "stock",
+    "section": "stock",
+    "condition": "Отличное",
+    "extra_photos_url": "https://t.me/mestniystore/13006",
+    "images": [
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_8d9a6ae9.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_a19e780e.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_f10787b2.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_2f16e185.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_69a76d29.jpg"
+    ],
+    "created_at": "2026-11-29 12:05:33.444414"
   }
 ]
