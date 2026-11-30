@@ -2628,46 +2628,6 @@
     "created_at": "2026-10-31T14:28:32.254001"
   },
   {
-    "id": 510,
-    "category_id": 4,
-    "brand": "cp_company",
-    "name": "Овершот C.P. Company",
-    "description": "Очень приятный материал, с карманом на груди. Замок полностью рабочий. Линза в плёнке. Размер по бирке: L. Состояние: Отлтчное, без нюансов. Оригинал.",
-    "price_byn": 350.0,
-    "prices": {
-      "BYN": 350.0,
-      "RUB": 10400,
-      "USD": 131,
-      "product_type": "stock",
-      "size_stock": {
-        "L": 1
-      },
-      "condition": "Отличное! ( линза в плёнке )",
-      "tag_size": "L",
-      "actual_size_raw": "L",
-      "extra_photos_url": "https://t.me/mestniystore/12627"
-    },
-    "sizes": [
-      "L"
-    ],
-    "size_stock": {
-      "L": 1
-    },
-    "stock": 1,
-    "product_type": "stock",
-    "section": "stock",
-    "condition": "Отличное! ( линза в плёнке )",
-    "extra_photos_url": "https://t.me/mestniystore/12627",
-    "images": [
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_c14f8d9b.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_d21ae26b.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_c0a396d5.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_1f642e21.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_cc1f3a4d.jpg"
-    ],
-    "created_at": "2026-11-01T14:28:51.540786"
-  },
-  {
     "id": 511,
     "category_id": 4,
     "brand": "cp_company",
