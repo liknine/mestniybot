@@ -33,6 +33,11 @@
   object-fit: contain;
 }
 
+/* Leave headroom above the avatar after removing the separate news row. */
+[data-mestniy-season="fir"] #profile .profile-card {
+  padding-top: clamp(30px, 9vw, 38px);
+}
+
 [data-mestniy-season="fir"] #profile .profile-identity {
   --winter-avatar-size: 96px;
   position: relative;
@@ -201,7 +206,7 @@
 .season-title-end { position: relative; }
 [data-mestniy-season="fir"] .season-title-end::before {
   content: ""; position:absolute; z-index:2; width:.76em; height:.66em;
-  left:calc(50% + .025em); top:-.37em; transform:translateX(-50%);
+  left:calc(50% + .025em); top:-.21em; transform:translateX(-50%);
   background:url("winter-e-hat-tilted.webp") center bottom / contain no-repeat;
   pointer-events:none;
 }
