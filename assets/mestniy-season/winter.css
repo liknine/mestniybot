@@ -6,7 +6,7 @@
 }
 
 /* Keep the plain wordmark clear of the search button on narrow screens. */
-@media (max-width: 389px) {
+@media (max-width: 400px) {
   [data-mestniy-season="fir"] #catalog > .top-header .brand {
     left: calc(50% - clamp(7px, 84px - 20vw, 20px));
     font-size: clamp(21px, 12vw - 17px, 27px);
@@ -16,8 +16,8 @@
 [data-mestniy-season="fir"][data-mestniy-snow] :is(#catalog, #profile) > .top-header .brand::after {
   content: "";
   position: absolute;
-  inset: .065em 0 auto;
-  height: .875em;
+  inset: -.055em 0 auto;
+  height: .995em;
   background: url("winter-title-snow.svg") center / 100% 100% no-repeat;
   pointer-events: none;
 }
@@ -200,27 +200,15 @@
 /* Final details: decorative layers only, outside all control hit areas. */
 .season-title-end { position: relative; }
 [data-mestniy-season="fir"] .season-title-end::before {
-  content: ""; position:absolute; z-index:2; width:.68em; height:.59em;
-  left:calc(50% + .1em); top:-.5em; transform:translateX(-50%);
+  content: ""; position:absolute; z-index:2; width:.76em; height:.66em;
+  left:calc(50% + .025em); top:-.37em; transform:translateX(-50%);
   background:url("winter-e-hat-tilted.webp") center bottom / contain no-repeat;
   pointer-events:none;
 }
-[data-mestniy-season="fir"] :is(#catalog,#profile) .news-chip {
-  position:relative; border-color:transparent; border-radius:14px;
-}
-[data-mestniy-season="fir"] :is(#catalog,#profile) .news-chip::after {
-  content:""; position:absolute; inset:-1px; border-radius:inherit; padding:2px;
-  background:repeating-linear-gradient(126deg,#b72138 0 5px,#fff6f3 5px 10px);
-  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
-  -webkit-mask-composite:xor;
-  mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
-  mask-composite:exclude; pointer-events:none;
-}
-[data-mestniy-season="fir"] #catalog .product-image::before {
-  content:""; position:absolute; inset:0 auto auto 0; z-index:1;
-  width:43%; aspect-ratio:148 / 91; pointer-events:none;
-  background:url("winter-plush-corner.webp") left top/100% 100% no-repeat;
-  filter:brightness(1.20);
+/* Generated candy rim fits only the square product photo, never the card. */
+[data-mestniy-season="fir"] :is(#catalog, #favorites) .product-image::before {
+  content:""; position:absolute; inset:0; z-index:1; pointer-events:none;
+  background:url("winter-candy-photo.webp") center / 100% 100% no-repeat;
 }
 [data-mestniy-season="fir"] #profile .profile-empty-purchase { position:relative; }
 [data-mestniy-season="fir"] #profile .profile-empty-purchase::before,
