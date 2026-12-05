@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="cap" x1=".25" y1="0" x2=".57" y2="1">
+      <stop stop-color="#fdfefe"/>
+      <stop offset=".49" stop-color="#edf3f5"/>
+      <stop offset="1" stop-color="#afc2cd"/>
+    </linearGradient>
+    <linearGradient id="drift" x1=".37" y1="0" x2=".55" y2="1">
+      <stop stop-color="#fafdfe"/>
+      <stop offset=".43" stop-color="#e7eff3"/>
+      <stop offset="1" stop-color="#aebfc9"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#cap)" stroke="#c6d2d9" stroke-width="1.8" stroke-opacity=".64">
+    <path d="M4 27C4 17 14 9 23 9c8-3 18-2 25 4 6 5 9 14 4 19-3 4-7 1-11-1-4-1-7 1-10 0s-7-4-11-1c-5 2-15 4-16-3Z"/>
+    <path d="M191 32c0-6 6-13 12-16 8-5 21-6 32-3 10 2 22 8 25 16 2 5-1 8-5 8-6 0-11-7-23-8-11-2-20 1-29 6-7 5-12 2-12-3Z"/>
+    <path d="M266 26c0-8 8-11 17-12 12-1 25 0 38-3 11-2 20 0 24 7 5 7 0 15-7 15-10-1-15 2-23-1-7-2-11 1-16 0-5-2-7 1-12 0-7-2-19 7-21-6Z"/>
+    <path d="M761 33c2-7 9-14 17-18 13-7 27-9 38-4 8 3 17 10 21 18 3 6-1 8-6 8-8 0-14-6-23-8-13-3-19 1-29 5-9 5-19 6-18-1Z"/>
+  </g>
+  <g fill="url(#drift)">
+    <path d="M299 120c9-4 14-9 21-15 8-7 15-9 24-14 10-6 20-8 29-4 12 5 19 14 29 21 6 5 12 8 18 12Z"/>
+    <path d="M878 120c9-4 15-8 21-12 10-7 17-6 26-10 9-4 16-2 24 3 12 7 19 13 29 19Z"/>
+  </g>
+</svg>

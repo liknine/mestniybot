@@ -1,0 +1,240 @@
+/* Seasonal assets are decorative. Keep the original controls and their hit areas. */
+.season-art {
+  display: none;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Keep the plain wordmark clear of the search button on narrow screens. */
+@media (max-width: 389px) {
+  [data-mestniy-season="fir"] #catalog > .top-header .brand {
+    left: calc(50% - clamp(7px, 84px - 20vw, 20px));
+    font-size: clamp(21px, 12vw - 17px, 27px);
+  }
+}
+
+[data-mestniy-season="fir"][data-mestniy-snow] :is(#catalog, #profile) > .top-header .brand::after {
+  content: "";
+  position: absolute;
+  inset: .065em 0 auto;
+  height: .875em;
+  background: url("winter-title-snow.svg") center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+[data-mestniy-season="fir"] #profile .purchase-title-row .row-icon > svg {
+  display: none;
+}
+
+[data-mestniy-season="fir"] #profile .season-purchase-gift {
+  display: block;
+  width: 27px;
+  height: 27px;
+  object-fit: contain;
+}
+
+[data-mestniy-season="fir"] #profile .profile-identity {
+  --winter-avatar-size: 96px;
+  position: relative;
+  grid-template-columns: var(--winter-avatar-size) minmax(0, 1fr);
+}
+
+[data-mestniy-season="fir"] #profile .profile-identity > .avatar {
+  width: var(--winter-avatar-size);
+  height: var(--winter-avatar-size);
+}
+
+[data-mestniy-season="fir"] #profile .profile-name {
+  overflow-wrap: anywhere;
+}
+
+[data-mestniy-season="fir"] .season-avatar-hat {
+  position: absolute;
+  z-index: 3;
+  top: calc((100% - var(--winter-avatar-size)) / 2 - 29px);
+  left: calc(var(--winter-avatar-size) * .035);
+  display: block;
+  width: calc(var(--winter-avatar-size) * .82);
+  height: 48px;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+@media (max-width: 350px) {
+  [data-mestniy-season="fir"] #profile .profile-identity {
+    --winter-avatar-size: 79px;
+  }
+
+  [data-mestniy-season="fir"] .season-avatar-hat {
+    top: calc((100% - var(--winter-avatar-size)) / 2 - 23px);
+    height: 39px;
+  }
+}
+
+/* The middle fastener lands on the 80% seam between Cart and Profile. */
+[data-mestniy-season="fir"] #bottomNav .season-nav-strand {
+  display: block;
+  position: absolute;
+  z-index: 3;
+  top: -1px;
+  left: 0;
+  width: 100%;
+  height: 14px;
+  pointer-events: none;
+}
+
+[data-mestniy-season="fir"] #bottomNav:has(
+  .nav-item[data-catalog-section="footwear"].active,
+  .nav-item[data-screen="cart"].active
+) {
+  --season-nav-accent: #28704c;
+}
+
+[data-mestniy-season="fir"] #bottomNav:has(
+  .nav-item[data-catalog-section="clothing"].active,
+  .nav-item[data-screen="favorites"].active,
+  .nav-item[data-screen="profile"].active
+) {
+  --season-nav-accent: #a92232;
+}
+
+[data-mestniy-season="fir"] #bottomNav .nav-item {
+  transition-property: transform, opacity, background-color, border-color;
+}
+
+[data-mestniy-season="fir"] #bottomNav .nav-item.active,
+[data-mestniy-season="fir"] #bottomNav .nav-item.active > span {
+  color: var(--season-nav-accent, #111);
+}
+
+[data-mestniy-season="fir"] #bottomNav::before {
+  top: auto;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 4px);
+  background: var(--season-nav-accent, #111);
+}
+
+
+.season-menu-entry {
+  flex: 0 0 auto;
+  border-top: 1px solid var(--line);
+}
+
+.season-menu-entry button {
+  align-items: center;
+  gap: 8px;
+}
+
+[data-mestniy-season="fir"] .season-menu-entry button {
+  color: #a92232;
+}
+
+.season-settings {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.season-settings [role="switch"] {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 54px;
+  border-bottom: 1px solid var(--line);
+  text-align: start;
+  font-size: 14px;
+}
+
+.season-settings [role="switch"] i {
+  position: relative;
+  width: 35px;
+  height: 21px;
+  flex: 0 0 35px;
+  border-radius: 14px;
+  background: #e5e5e1;
+}
+
+.season-settings [role="switch"] i::before {
+  content: "";
+  position: absolute;
+  inset: 3px auto 3px 3px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 2px #0002;
+}
+
+.season-settings [aria-checked="true"] i {
+  background: #28704c;
+}
+
+.season-settings [aria-checked="true"] i::before {
+  inset-inline-start: auto;
+  inset-inline-end: 3px;
+}
+
+.season-menu-back,
+.season-resume {
+  min-height: 44px;
+  margin-top: 12px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-align: start;
+  font-size: 13px;
+}
+
+.season-resume {
+  color: #28704c;
+}
+
+.season-status:empty {
+  display: none;
+}
+
+.season-status {
+  margin: 8px 0 0;
+  color: #a92232;
+  font-size: 12px;
+}
+
+/* Final details: decorative layers only, outside all control hit areas. */
+.season-title-end { position: relative; }
+[data-mestniy-season="fir"] .season-title-end::before {
+  content: ""; position:absolute; z-index:2; width:.68em; height:.59em;
+  left:calc(50% + .1em); top:-.5em; transform:translateX(-50%);
+  background:url("winter-e-hat-tilted.webp") center bottom / contain no-repeat;
+  pointer-events:none;
+}
+[data-mestniy-season="fir"] :is(#catalog,#profile) .news-chip {
+  position:relative; border-color:transparent; border-radius:14px;
+}
+[data-mestniy-season="fir"] :is(#catalog,#profile) .news-chip::after {
+  content:""; position:absolute; inset:-1px; border-radius:inherit; padding:2px;
+  background:repeating-linear-gradient(126deg,#b72138 0 5px,#fff6f3 5px 10px);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;
+  mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  mask-composite:exclude; pointer-events:none;
+}
+[data-mestniy-season="fir"] #catalog .product-image::before {
+  content:""; position:absolute; inset:0 auto auto 0; z-index:1;
+  width:43%; aspect-ratio:148 / 91; pointer-events:none;
+  background:url("winter-plush-corner.webp") left top/100% 100% no-repeat;
+  filter:brightness(1.20);
+}
+[data-mestniy-season="fir"] #profile .profile-empty-purchase { position:relative; }
+[data-mestniy-season="fir"] #profile .profile-empty-purchase::before,
+[data-mestniy-season="fir"] #profile .profile-empty-purchase::after {
+  content:""; position:absolute; bottom:13px; pointer-events:none; aspect-ratio: .86;
+  background:url("winter-profile-plush-tree.webp") center bottom / contain no-repeat;
+}
+[data-mestniy-season="fir"] #profile .profile-empty-purchase::before {
+  right:45px; width:clamp(26px,10vw,40px); transform:scaleX(-1);
+}
+[data-mestniy-season="fir"] #profile .profile-empty-purchase::after {
+  right:16px; width:clamp(37px,14vw,57px);
+}
+[data-mestniy-season="fir"] #profile .profile-empty-purchase button { position:relative; z-index:1; }
+.season-snowfall { position:fixed; inset:0 0 auto; width:100%; pointer-events:none; z-index:5; display:none; }
+[data-mestniy-season="fir"][data-mestniy-snow]:not([data-mestniy-suspended]) .season-snowfall[data-running] { display:block; }
+@media (prefers-reduced-motion:reduce) { .season-snowfall { display:none !important; } }

@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ru">
+<html lang="ru" data-mestniy-season="fir">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
@@ -11,6 +11,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Roboto+Condensed:wght@500;600&amp;display=swap" rel="stylesheet"/>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <link href="style.css?v=mestniy_admin_delete_restore_v1" rel="stylesheet"/>
+<link href="assets/mestniy-season/winter.css?v=mestniy_dec05_v1" rel="stylesheet"/>
+<script defer src="assets/mestniy-season/winter.js?v=mestniy_dec05_v1"></script>
+<script defer src="assets/mestniy-season/winter-snowfall-v5.js?v=mestniy_dec05_v1"></script>
 </head>
 <body>
 <div class="app-loader" id="appLoader">ЗАГРУЗКА КАТАЛОГА</div><div class="app" id="app">
@@ -38,7 +41,7 @@
 <section class="screen" id="catalog">
 <header class="top-header">
 <button class="icon-btn" data-drawer="menu"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button>
-<div class="brand" data-go="catalog" role="button" tabindex="0" aria-label="Перейти в каталог">MESTNIY STORE</div>
+<div class="brand" data-go="catalog" role="button" tabindex="0" aria-label="Перейти в каталог">MESTNIY STOR<span class="season-title-end">E</span></div>
 <div class="header-actions"><button class="icon-btn" data-search=""><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg></button><button class="icon-btn" data-go="cart"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Zm4 0V6a3 3 0 0 1 6 0v2"></path></svg></button></div>
 </header>
 <div class="search-panel"><input id="searchInput" placeholder="Поиск по каталогу"/></div>
@@ -73,15 +76,15 @@
 <main class="content" id="orderSuccessBody"></main>
 </section>
 <section class="screen" id="profile">
-<header class="top-header"><button class="icon-btn" data-drawer="menu"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button><div class="brand" data-go="catalog" role="button" tabindex="0" aria-label="Перейти в каталог">MESTNIY STORE</div><div class="header-actions"><button class="icon-btn" data-go="cart"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Zm4 0V6a3 3 0 0 1 6 0v2"></path></svg></button></div></header>
+<header class="top-header"><button class="icon-btn" data-drawer="menu"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button><div class="brand" data-go="catalog" role="button" tabindex="0" aria-label="Перейти в каталог">MESTNIY STOR<span class="season-title-end">E</span></div><div class="header-actions"><button class="icon-btn" data-go="cart"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Zm4 0V6a3 3 0 0 1 6 0v2"></path></svg></button></div></header>
 <main class="content">
 <button class="news-chip" data-go="news"><i></i>МОИ НОВОСТИ</button>
 <div class="profile-card">
-<div class="profile-identity"><img alt="MESTNIY MANAGER" class="avatar" id="profileAvatar" src="assets/profile-fallback.webp"/><div class="profile-copy"><div class="profile-name" id="profileUsername">ПОЛЬЗОВАТЕЛЬ</div><div class="profile-sub">Покупатель</div></div></div>
+<div class="profile-identity"><img alt="MESTNIY MANAGER" class="avatar" id="profileAvatar" src="assets/profile-fallback.webp"/><div class="profile-copy"><div class="profile-name" id="profileUsername">ПОЛЬЗОВАТЕЛЬ</div><div class="profile-sub">Покупатель</div></div><img class="season-art season-avatar-hat" src="assets/mestniy-season/winter-avatar-hat.webp" alt="" aria-hidden="true" decoding="async"/></div>
 <div class="stats"><div class="stat"><strong id="profileOrderCount">0</strong>Покупок</div><div class="stat"><strong id="profileFavCount">0</strong>Избранное</div><div class="stat"><strong id="profileCartCount">0</strong>В корзине</div></div>
 </div>
 <section class="purchase-section">
-<button class="purchase-title-row" data-go="orders"><span class="row-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m3 7 9-4 9 4-9 4-9-4Zm0 0v10l9 4 9-4V7M12 11v10"></path></svg></span><span>МОИ ПОКУПКИ</span><span class="purchase-state" id="purchaseCountLabel">0 ПОКУПОК</span></button>
+<button class="purchase-title-row" data-go="orders"><span class="row-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m3 7 9-4 9 4-9 4-9-4Zm0 0v10l9 4 9-4V7M12 11v10"></path></svg><img class="season-art season-purchase-gift" src="assets/mestniy-season/winter-purchase-gift.png" width="27" height="27" alt="" aria-hidden="true" decoding="async"/></span><span>МОИ ПОКУПКИ</span><span class="purchase-state" id="purchaseCountLabel">0 ПОКУПОК</span></button>
 <div id="latestOrderPreview"></div>
 </section>
 <button class="profile-row" data-go="favorites"><span class="row-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"></path></svg></span>ИЗБРАННОЕ<span class="arrow">›</span></button>
@@ -152,6 +155,7 @@
 <button class="nav-item" data-screen="favorites"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"></path></svg><span>ИЗБРАННОЕ</span></button>
 <button class="nav-item" data-screen="cart"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Zm4 0V6a3 3 0 0 1 6 0v2"></path></svg><span>КОРЗИНА</span><b class="count-badge" id="cartBadge">0</b></button>
 <button class="nav-item" data-screen="profile"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 9a7 7 0 0 1 14 0"></path></svg><span>ПРОФИЛЬ</span></button>
+<img class="season-art season-nav-strand" src="assets/mestniy-season/winter-nav-attachment.webp" width="1050" height="89" alt="" aria-hidden="true" decoding="async"/>
 </nav>
 </div>
 <div aria-live="polite" class="toast" id="toast" role="status"></div>
@@ -161,6 +165,22 @@
 <div id="drawerBody"></div>
 </aside>
 </div>
-<script defer="" src="app.js?v=mestniy_belpost_address_v2"></script>
+<template id="seasonSettingsTemplate">
+<div class="season-settings">
+  <button type="button" role="switch" aria-checked="false" data-season-option="enabled">
+    <span>Праздничное оформление</span><i aria-hidden="true"></i>
+  </button>
+  <button type="button" role="switch" aria-checked="false" data-season-option="snow">
+    <span>Снег</span><i aria-hidden="true"></i>
+  </button>
+  <button type="button" role="switch" aria-checked="false" data-season-option="music">
+    <span>Музыка</span><i aria-hidden="true"></i>
+  </button>
+  <button type="button" class="season-resume" data-season-resume hidden>Продолжить музыку</button>
+  <p class="season-status" data-season-status role="status"></p>
+  <button type="button" class="season-menu-back" data-drawer="menu">← В меню</button>
+</div>
+</template>
+<script defer="" src="app.js?v=mestniy_dec05_v1"></script>
 </body>
 </html>

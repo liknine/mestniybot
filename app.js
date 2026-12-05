@@ -1169,12 +1169,16 @@ function renderMenuDrawer(){
   const availableCategories=Object.entries(CATEGORY_LABELS).filter(([value])=>scopedProducts.some(product=>productCategory(product)===value));
   const collections=`<div class="drawer-list"><button data-menu-category="all">НОВАЯ КОЛЛЕКЦИЯ <span>›</span></button>${availableCategories.map(([value,label])=>`<button data-menu-category="${value}">${label} <span>›</span></button>`).join('')}<button data-go="favorites">ИЗБРАННОЕ <span>›</span></button><button data-go="profile">ПРОФИЛЬ <span>›</span></button><button data-go="orders">МОИ ПОКУПКИ <span>›</span></button><button data-go="bonuses">МОИ БОНУСЫ <span>›</span></button><button data-go="news">МОИ НОВОСТИ <span>›</span></button></div>`;
   const brandList=`<div class="drawer-list">${brands.map(brand=>`<button data-menu-brand="${escapeHtml(brand)}">${escapeHtml(brand)} <span>›</span></button>`).join('')}</div>`;
-  body.innerHTML=`<div class="drawer-tabs menu-tabs"><button class="drawer-tab ${state.menuTab==='collections'?'active':''}" data-menu-tab="collections">КОЛЛЕКЦИИ</button><button class="drawer-tab ${state.menuTab==='brands'?'active':''}" data-menu-tab="brands">БРЕНДЫ</button></div><div class="menu-panel">${state.menuTab==='brands'?brandList:collections}</div>`;
+  body.innerHTML=`<div class="drawer-tabs menu-tabs"><button class="drawer-tab ${state.menuTab==='collections'?'active':''}" data-menu-tab="collections">КОЛЛЕКЦИИ</button><button class="drawer-tab ${state.menuTab==='brands'?'active':''}" data-menu-tab="brands">БРЕНДЫ</button></div><div class="menu-panel">${state.menuTab==='brands'?brandList:collections}</div><div class="drawer-list season-menu-entry"><button type="button" data-drawer="season">Новогодний режим <span aria-hidden="true">›</span></button></div>`;
 }
 function openDrawer(type){
   const overlay=document.getElementById('drawerOverlay'),title=document.getElementById('drawerTitle');
   if(type==='filter'){title.textContent='ФИЛЬТР';state.filterDraft={...state.filters};state.filterTab='categories';renderFilterDrawer()}
   else if(type==='sort'){title.textContent='СОРТИРОВКА';renderSortDrawer()}
+  else if(type==='season' && window.mestniySeason){
+    title.textContent='Новогодний режим';
+    window.mestniySeason.renderSettings(document.getElementById('drawerBody'));
+  }
   else{title.textContent='MESTNIY STORE';state.menuTab='collections';renderMenuDrawer()}
   overlay.classList.add('open');
 }
