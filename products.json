@@ -3757,46 +3757,6 @@
     "created_at": "2026-11-28T13:08:54.172460"
   },
   {
-    "id": 573,
-    "category_id": 10,
-    "brand": "cp_company",
-    "name": "Балаклава C.P. Company Goggle",
-    "description": "Плотный, тёплый материал. Все бирки на месте. Размер по бирке: UNI. Высота: 30.5 ; Ширина: 24. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 450.0,
-    "prices": {
-      "BYN": 450.0,
-      "RUB": 13200,
-      "USD": 168,
-      "product_type": "stock",
-      "size_stock": {
-        "UNI": 1
-      },
-      "condition": "Отличное! ( в комплекте с этикетками )",
-      "tag_size": "UNI",
-      "actual_size_raw": null,
-      "extra_photos_url": "https://t.me/mestniystore/12986"
-    },
-    "sizes": [
-      "UNI"
-    ],
-    "size_stock": {
-      "UNI": 1
-    },
-    "stock": 1,
-    "product_type": "stock",
-    "section": "stock",
-    "condition": "Отличное! ( в комплекте с этикетками )",
-    "extra_photos_url": "https://t.me/mestniystore/12986",
-    "images": [
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_c46797fa.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_3e952a8f.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_7318c5be.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_da8d1f97.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_62d03478.jpg"
-    ],
-    "created_at": "2026-11-29T07:34:21.430557"
-  },
-  {
     "id": 574,
     "category_id": 2,
     "brand": "stone_island",
