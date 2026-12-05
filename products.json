@@ -3915,45 +3915,5 @@
       "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_69a76d29.jpg"
     ],
     "created_at": "2026-11-29T12:05:33.444414"
-  },
-  {
-    "id": 577,
-    "category_id": 9,
-    "brand": "cp_company",
-    "name": "Шапка C.P. Company Goggle",
-    "description": "Очень классная, чёрная, плотный и приятный материал, тянется. Размер по бирке: UNI. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 370.0,
-    "prices": {
-      "BYN": 370.0,
-      "RUB": 10900,
-      "USD": 138,
-      "product_type": "stock",
-      "size_stock": {
-        "UNI": 1
-      },
-      "condition": "Отличное! ( линзы в плёнке )",
-      "tag_size": "UNI",
-      "actual_size_raw": "UNI",
-      "extra_photos_url": "https://t.me/mestniystore/13011"
-    },
-    "sizes": [
-      "UNI"
-    ],
-    "size_stock": {
-      "UNI": 1
-    },
-    "stock": 1,
-    "product_type": "stock",
-    "section": "stock",
-    "condition": "Отличное! ( линзы в плёнке )",
-    "extra_photos_url": "https://t.me/mestniystore/13011",
-    "images": [
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_34c15db9.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_aeb8dc0b.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_fd6d63ab.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_94efe34c.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_328f2263.jpg"
-    ],
-    "created_at": "2026-12-02T11:27:44.867537"
   }
 ]
