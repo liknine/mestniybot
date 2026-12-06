@@ -3835,5 +3835,45 @@
       "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_409a4aef.jpg"
     ],
     "created_at": "2026-12-06 13:34:16.952261"
+  },
+  {
+    "id": 580,
+    "category_id": 3,
+    "brand": "cp_company",
+    "name": "Жилетка C.P. Company Garment Dyeing Taylon P",
+    "description": "Очень классный, приятный, материал. Очень красивый. Крутой дизайн за счёт множества карманов, высокого горла. Внутри на подкладке. Размер по бирке: 48. Состояние: Отличное, без нюансов. Оригинал.",
+    "price_byn": 550.0,
+    "prices": {
+      "BYN": 550.0,
+      "RUB": 16000,
+      "USD": 205,
+      "product_type": "stock",
+      "size_stock": {
+        "M": 1
+      },
+      "condition": "Отличное",
+      "tag_size": "48",
+      "actual_size_raw": "M",
+      "extra_photos_url": "https://t.me/mestniystore/13032"
+    },
+    "sizes": [
+      "M"
+    ],
+    "size_stock": {
+      "M": 1
+    },
+    "stock": 1,
+    "product_type": "stock",
+    "section": "stock",
+    "condition": "Отличное",
+    "extra_photos_url": "https://t.me/mestniystore/13032",
+    "images": [
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_09783a6b.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_c71772f2.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_6a31fb1e.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_ac1b38a8.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_63e2cf92.jpg"
+    ],
+    "created_at": "2026-12-06 13:48:56.451315"
   }
 ]
