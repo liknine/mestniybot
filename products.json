@@ -3875,5 +3875,45 @@
       "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_63e2cf92.jpg"
     ],
     "created_at": "2026-12-06 13:48:56.451315"
+  },
+  {
+    "id": 581,
+    "category_id": 2,
+    "brand": "stone_island",
+    "name": "Куртка Stone Island Nylon Metal Watro - TC In Econyl Regenerated Nylon",
+    "description": "Невероятно красивый материал, очень классный, красиво переливается на солнце. Размер по бирке: M. Состояние: Идеальное, без каких - либо нюансов. Оригинал.",
+    "price_byn": 1250.0,
+    "prices": {
+      "BYN": 1250.0,
+      "RUB": 7003,
+      "USD": 468,
+      "product_type": "stock",
+      "size_stock": {
+        "M": 1
+      },
+      "condition": "Идеальное",
+      "tag_size": "M",
+      "actual_size_raw": "M",
+      "extra_photos_url": "https://t.me/mestniystore/13037"
+    },
+    "sizes": [
+      "M"
+    ],
+    "size_stock": {
+      "M": 1
+    },
+    "stock": 1,
+    "product_type": "stock",
+    "section": "stock",
+    "condition": "Идеальное",
+    "extra_photos_url": "https://t.me/mestniystore/13037",
+    "images": [
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_3817c800.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_de6ab500.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_9486b23d.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_83ef4ce4.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_896784c6.jpg"
+    ],
+    "created_at": "2026-12-06 15:50:04.256186"
   }
 ]
