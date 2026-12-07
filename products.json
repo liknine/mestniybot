@@ -3915,5 +3915,45 @@
       "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_896784c6.jpg"
     ],
     "created_at": "2026-12-06 15:50:04.256186"
+  },
+  {
+    "id": 582,
+    "category_id": 6,
+    "brand": "stone_island",
+    "name": "Худи Stone Island",
+    "description": "Приятный материал, плотный. С оригинальным патчем. Все бирки на месте. Размер по бирке: S. Состояние: Отличное, без нюансов. Оригинал.",
+    "price_byn": 430.0,
+    "prices": {
+      "BYN": 430.0,
+      "RUB": 12600,
+      "USD": 161,
+      "product_type": "stock",
+      "size_stock": {
+        "S-M": 1
+      },
+      "condition": "Отличное",
+      "tag_size": "S",
+      "actual_size_raw": "S-M",
+      "extra_photos_url": "https://t.me/mestniystore/13042"
+    },
+    "sizes": [
+      "S-M"
+    ],
+    "size_stock": {
+      "S-M": 1
+    },
+    "stock": 1,
+    "product_type": "stock",
+    "section": "stock",
+    "condition": "Отличное",
+    "extra_photos_url": "https://t.me/mestniystore/13042",
+    "images": [
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_34cf128d.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_caf8a9b1.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_85521214.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_2ed2ee23.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_19f90bbd.jpg"
+    ],
+    "created_at": "2026-12-07 06:59:39.071038"
   }
 ]
