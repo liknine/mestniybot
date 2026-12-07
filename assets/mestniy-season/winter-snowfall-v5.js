@@ -9,7 +9,7 @@
   const ctx = surface.getContext('2d', { alpha: true });
   if (!ctx) return;
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  const scenes = ['catalog', 'profile'].map(id => document.getElementById(id)).filter(Boolean);
+  const scenes = ['home', 'catalog', 'profile'].map(id => document.getElementById(id)).filter(Boolean);
   let flakes = [], frame = 0, prev = 0, width = 0, height = 0, dpr = 0;
   function active() {
     return root.dataset.mestniySeason === 'fir' && root.hasAttribute('data-mestniy-snow')
@@ -20,22 +20,25 @@
     const nav = document.getElementById('bottomNav');
     const box = app.getBoundingClientRect();
     const w = Math.round(Math.min(innerWidth, box.width || innerWidth));
-    const h = Math.round(Math.min(innerHeight, nav && !nav.hidden ? nav.getBoundingClientRect().top : innerHeight));
+    const foreground = document.querySelector('#catalog.active #catalogGrid, #home.active .home-news-shell');
+    const navTop = nav && !nav.hidden ? nav.getBoundingClientRect().top : innerHeight;
+    const h = Math.max(0, Math.round(Math.min(innerHeight, navTop, foreground?.getBoundingClientRect().top ?? innerHeight)));
     const dpi = Math.min(devicePixelRatio || 1, 1.5);
-    if (w <= 0 || h <= 0) return;
+    if (w <= 0 || h <= 0) return false;
     surface.style.left = Math.max(0, box.left) + 'px';
-    if (w === width && h === height && dpi === dpr) return;
+    if (w === width && h === height && dpi === dpr) return true;
     width = w; height = h; dpr = dpi;
     surface.style.width = w + 'px'; surface.style.height = h + 'px';
     surface.width = Math.round(w * dpi); surface.height = Math.round(h * dpi);
     ctx.setTransform(dpi, 0, 0, dpi, 0, 0);
-    flakes = Array.from({length: Math.max(34, Math.min(68, Math.round(w * h / 6200)))}, (_, i) => {
+    flakes = Array.from({length: Math.max(12, Math.min(44, Math.round(w * h / 8500)))}, (_, i) => {
       const depth = i % 8 === 0 ? 2 : (i % 3 === 0 ? 1 : 0);
       return { x:Math.random()*w, y:Math.random()*h, depth, phase:Math.random()*6.28,
         r:[.72,1.15,1.7][depth] + Math.random()*[.53,.55,.78][depth],
-        vy:[24,38,57][depth]+Math.random()*[12,15,18][depth], vx:Math.random()*12-4,
+        vy:[19,28,39][depth]+Math.random()*[8,11,13][depth], vx:Math.random()*12-4,
         alpha:[.54,.69,.82][depth]+Math.random()*.1 };
     });
+    return true;
   }
   function animate(now) {
     frame = 0;
@@ -68,7 +71,7 @@
   }
   function sync() {
     if (!active()) { stop(); return; }
-    layout();
+    if (!layout()) { stop(); return; }
     surface.setAttribute('data-running','');
     if (!frame) frame=requestAnimationFrame(animate);
   }
@@ -78,6 +81,7 @@
   const nav=document.getElementById('bottomNav');
   if(nav) observer.observe(nav,{attributes:true,attributeFilter:['hidden','class']});
   window.addEventListener('resize', sync,{passive:true});
+  window.addEventListener('scroll', sync,{passive:true});
   window.visualViewport?.addEventListener('resize', sync,{passive:true});
   document.addEventListener('visibilitychange', sync);
   window.addEventListener('pagehide', stop);

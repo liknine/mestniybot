@@ -11,9 +11,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Roboto+Condensed:wght@500;600&amp;display=swap" rel="stylesheet"/>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <link href="style.css?v=mestniy_admin_delete_restore_v1" rel="stylesheet"/>
-<link href="assets/mestniy-season/winter.css?v=mestniy_dec05_hat_fix" rel="stylesheet"/>
+<link href="assets/mestniy-season/winter.css?v=mestniy_dec06_fit" rel="stylesheet"/>
+<link href="assets/mestniy-season/burgundy.css?v=mestniy_dec06_fit" rel="stylesheet"/>
 <script defer src="assets/mestniy-season/winter.js?v=mestniy_dec05_v1"></script>
-<script defer src="assets/mestniy-season/winter-snowfall-v5.js?v=mestniy_dec05_v1"></script>
+<script defer src="assets/mestniy-season/winter-snowfall-v5.js?v=mestniy_dec06"></script>
 </head>
 <body>
 <div class="app-loader" id="appLoader">ЗАГРУЗКА КАТАЛОГА</div><div class="app" id="app">
@@ -21,8 +22,8 @@
 <img alt="Интерьер MESTNIY STORE" class="home-bg" src="assets/home-exhibition-hq.jpg?v=9" decoding="async" fetchpriority="high"/>
 <div class="home-shade"></div>
 <div class="home-inner">
-<div class="home-title">MESTNIY STORE</div>
-<div class="home-spacer" aria-hidden="true"></div>
+<div class="home-title"><span class="winter-glyph-cap winter-cap-short">M</span>ESTNIY ST<span class="winter-glyph-cap">O</span>RE</div>
+<div class="home-spacer" aria-hidden="true"><img class="burgundy-hero" alt="" src="assets/mestniy-season/winter-plush-right-sleeve.webp" width="900" height="675" decoding="async"/></div>
 <section class="home-news-shell is-open" id="homeNewsShell" aria-label="Новости магазина">
 <div class="home-news-head">
 <button class="home-news-toggle" data-home-news-toggle type="button" aria-expanded="true" aria-controls="homeNewsPanel">
@@ -41,11 +42,12 @@
 <section class="screen" id="catalog">
 <header class="top-header">
 <button class="icon-btn" data-drawer="menu"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button>
-<div class="brand" data-go="catalog" role="button" tabindex="0" aria-label="Перейти в каталог">MESTNIY STOR<span class="season-title-end">E</span></div>
+<div class="brand" data-go="catalog" role="button" tabindex="0" aria-label="Перейти в каталог"><span class="winter-glyph-cap winter-cap-short">M</span>EST<span class="winter-glyph-drift">N</span>IY ST<span class="winter-glyph-cap">O</span>R<span class="season-title-end">E</span></div>
 <div class="header-actions"><button class="icon-btn" data-search=""><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg></button><button class="icon-btn" data-go="cart"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Zm4 0V6a3 3 0 0 1 6 0v2"></path></svg></button></div>
 </header>
 <div class="search-panel"><input id="searchInput" placeholder="Поиск по каталогу"/></div>
 <main class="content">
+<div class="burgundy-strand" aria-hidden="true"><img alt="" src="assets/mestniy-season/burgundy-garland-milk.webp" width="1170" height="108" decoding="async"/></div>
 <div class="toolbar"><button data-drawer="filter" id="filterBtn">ФИЛЬТРЫ  +</button><button data-drawer="sort" id="sortBtn">НОВИЗНА <span>⌄</span></button></div>
 <div class="currency-switch" aria-label="Выбор валюты"><button data-currency="BYN">BYN</button><button data-currency="RUB">RUB</button><button data-currency="USD">USD</button></div>
 <div class="product-grid" id="catalogGrid"></div>
@@ -75,15 +77,16 @@
 <main class="content" id="orderSuccessBody"></main>
 </section>
 <section class="screen" id="profile">
-<header class="top-header"><button class="icon-btn" data-drawer="menu"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button><div class="brand" data-go="catalog" role="button" tabindex="0" aria-label="Перейти в каталог">MESTNIY STOR<span class="season-title-end">E</span></div><div class="header-actions"><button class="icon-btn" data-go="cart"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Zm4 0V6a3 3 0 0 1 6 0v2"></path></svg></button></div></header>
+<header class="top-header"><button class="icon-btn" data-drawer="menu"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button><div class="brand" data-go="catalog" role="button" tabindex="0" aria-label="Перейти в каталог"><span class="winter-glyph-cap winter-cap-short">M</span>EST<span class="winter-glyph-drift">N</span>IY ST<span class="winter-glyph-cap">O</span>R<span class="season-title-end">E</span></div><div class="header-actions"><button class="icon-btn" data-go="cart"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Zm4 0V6a3 3 0 0 1 6 0v2"></path></svg></button></div></header>
 <main class="content">
 <div class="profile-card">
-<div class="profile-identity"><img alt="MESTNIY MANAGER" class="avatar" id="profileAvatar" src="assets/profile-fallback.webp"/><div class="profile-copy"><div class="profile-name" id="profileUsername">ПОЛЬЗОВАТЕЛЬ</div><div class="profile-sub">Покупатель</div></div><img class="season-art season-avatar-hat" src="assets/mestniy-season/winter-avatar-hat.webp" alt="" aria-hidden="true" decoding="async"/></div>
+<div class="profile-identity"><div class="season-avatar-frame"><img alt="MESTNIY MANAGER" class="avatar" id="profileAvatar" src="assets/profile-fallback.webp"/><img class="season-art season-avatar-hat" src="assets/mestniy-season/winter-avatar-hat.webp?v=mestniy_dec06_fit" alt="" aria-hidden="true" decoding="async"/></div><div class="profile-copy"><div class="profile-name" id="profileUsername">ПОЛЬЗОВАТЕЛЬ</div><div class="profile-sub">Покупатель</div></div></div>
 <div class="stats"><div class="stat"><strong id="profileOrderCount">0</strong>Покупок</div><div class="stat"><strong id="profileFavCount">0</strong>Избранное</div><div class="stat"><strong id="profileCartCount">0</strong>В корзине</div></div>
 </div>
 <section class="purchase-section">
 <button class="purchase-title-row" data-go="orders"><span class="row-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m3 7 9-4 9 4-9 4-9-4Zm0 0v10l9 4 9-4V7M12 11v10"></path></svg><img class="season-art season-purchase-gift" src="assets/mestniy-season/winter-purchase-gift.png" width="27" height="27" alt="" aria-hidden="true" decoding="async"/></span><span>МОИ ПОКУПКИ</span><span class="purchase-state" id="purchaseCountLabel">0 ПОКУПОК</span></button>
 <div id="latestOrderPreview"></div>
+<div class="burgundy-drift" aria-hidden="true"></div>
 </section>
 <button class="profile-row" data-go="favorites"><span class="row-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"></path></svg></span>ИЗБРАННОЕ<span class="arrow">›</span></button>
 </main>
@@ -153,7 +156,6 @@
 <button class="nav-item" data-screen="favorites"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"></path></svg><span>ИЗБРАННОЕ</span></button>
 <button class="nav-item" data-screen="cart"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Zm4 0V6a3 3 0 0 1 6 0v2"></path></svg><span>КОРЗИНА</span><b class="count-badge" id="cartBadge">0</b></button>
 <button class="nav-item" data-screen="profile"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 9a7 7 0 0 1 14 0"></path></svg><span>ПРОФИЛЬ</span></button>
-<img class="season-art season-nav-strand" src="assets/mestniy-season/winter-nav-attachment.webp" width="1050" height="89" alt="" aria-hidden="true" decoding="async"/>
 </nav>
 </div>
 <div aria-live="polite" class="toast" id="toast" role="status"></div>
@@ -165,6 +167,7 @@
 </div>
 <template id="seasonSettingsTemplate">
 <div class="season-settings">
+  <p class="season-settings-intro">Снег и музыку можно настроить отдельно. Музыка не включается сама.</p>
   <button type="button" role="switch" aria-checked="false" data-season-option="enabled">
     <span>Праздничное оформление</span><i aria-hidden="true"></i>
   </button>
