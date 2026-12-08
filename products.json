@@ -4155,5 +4155,45 @@
       "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_bf4a8572.jpg"
     ],
     "created_at": "2026-12-08 17:10:17.747389"
+  },
+  {
+    "id": 588,
+    "category_id": 6,
+    "brand": "stone_island",
+    "name": "Свитшот Stone Island Junior",
+    "description": "Приятный материал, плотный. С оригинальным патчем. Все бирки на месте. С карманом на груди. Размер по бирке: 14/170. Состояние: Отличное, без нюансов. Оригинал.",
+    "price_byn": 260.0,
+    "prices": {
+      "BYN": 260.0,
+      "RUB": 7900,
+      "USD": 97,
+      "product_type": "stock",
+      "size_stock": {
+        "S-M": 1
+      },
+      "condition": "Отличное",
+      "tag_size": "14/170",
+      "actual_size_raw": "S-M",
+      "extra_photos_url": "https://t.me/mestniystore/13073"
+    },
+    "sizes": [
+      "S-M"
+    ],
+    "size_stock": {
+      "S-M": 1
+    },
+    "stock": 1,
+    "product_type": "stock",
+    "section": "stock",
+    "condition": "Отличное",
+    "extra_photos_url": "https://t.me/mestniystore/13073",
+    "images": [
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_9e79aea0.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_aa807a95.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_7a794e0a.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_8a80dce9.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_b8958980.jpg"
+    ],
+    "created_at": "2026-12-08 17:14:22.075238"
   }
 ]
