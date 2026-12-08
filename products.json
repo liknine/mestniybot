@@ -4115,5 +4115,45 @@
       "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_950dc4c2.jpg"
     ],
     "created_at": "2026-12-08 16:47:57.788378"
+  },
+  {
+    "id": 587,
+    "category_id": 6,
+    "brand": "carhartt",
+    "name": "Худи Carhartt",
+    "description": "Приятный материал, плотный. Есть карман спереди, с логотип. Размер по бирке: M. Состояние: Отличное, без нюансов. Оригинал.",
+    "price_byn": 100.0,
+    "prices": {
+      "BYN": 100.0,
+      "RUB": 3400,
+      "USD": 37,
+      "product_type": "stock",
+      "size_stock": {
+        "XL": 1
+      },
+      "condition": "Отличное",
+      "tag_size": "M",
+      "actual_size_raw": "XL",
+      "extra_photos_url": "https://t.me/mestniystore/13068"
+    },
+    "sizes": [
+      "XL"
+    ],
+    "size_stock": {
+      "XL": 1
+    },
+    "stock": 1,
+    "product_type": "stock",
+    "section": "stock",
+    "condition": "Отличное",
+    "extra_photos_url": "https://t.me/mestniystore/13068",
+    "images": [
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_d3a375c8.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_e914e2ed.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_9292d0eb.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_c8229e96.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_bf4a8572.jpg"
+    ],
+    "created_at": "2026-12-08 17:10:17.747389"
   }
 ]
