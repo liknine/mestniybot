@@ -4035,5 +4035,45 @@
       "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_65776b58.jpg"
     ],
     "created_at": "2026-12-08 07:53:25.068277"
+  },
+  {
+    "id": 585,
+    "category_id": 6,
+    "brand": "stone_island",
+    "name": "Свитшот Stone Island",
+    "description": "Приятный материал, плотный. С оригинальным патчем. Размер по бирке: L. Состояние: Отличное, без нюансов. Срезаны бирки под CLG кодом. Оригинал.",
+    "price_byn": 360.0,
+    "prices": {
+      "BYN": 360.0,
+      "RUB": 10700,
+      "USD": 134,
+      "product_type": "stock",
+      "size_stock": {
+        "L": 1
+      },
+      "condition": "Отличное",
+      "tag_size": "L",
+      "actual_size_raw": "L",
+      "extra_photos_url": "https://t.me/mestniystore/13058"
+    },
+    "sizes": [
+      "L"
+    ],
+    "size_stock": {
+      "L": 1
+    },
+    "stock": 1,
+    "product_type": "stock",
+    "section": "stock",
+    "condition": "Отличное",
+    "extra_photos_url": "https://t.me/mestniystore/13058",
+    "images": [
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_664ba631.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_afa183a7.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_875149b8.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_42bd9266.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_31e8c646.jpg"
+    ],
+    "created_at": "2026-12-08 08:08:06.966828"
   }
 ]
