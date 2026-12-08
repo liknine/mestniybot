@@ -3885,8 +3885,8 @@
     "price_byn": 1250.0,
     "prices": {
       "BYN": 1250.0,
-      "RUB": 7003,
-      "USD": 468,
+      "RUB": 35700.0,
+      "USD": 468.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1
