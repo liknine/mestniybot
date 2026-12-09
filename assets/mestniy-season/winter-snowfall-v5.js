@@ -10,45 +10,88 @@
   if (!ctx) return;
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const scenes = ['home', 'catalog', 'profile'].map(id => document.getElementById(id)).filter(Boolean);
-  let flakes = [], frame = 0, prev = 0, width = 0, height = 0, dpr = 0;
+  const nav = document.getElementById('bottomNav');
+  const viewport = window.visualViewport;
+  const telegram = window.Telegram?.WebApp;
+  const flakes = [];
+  let frame = 0, prev = 0, width = 0, height = 0, dpr = 0, top = 0, count = 0;
+  let viewportLeft = 0;
+  let scene, foreground, layoutDirty = true, clipDirty = true, clipped = -1;
   function active() {
     return root.dataset.mestniySeason === 'fir' && root.hasAttribute('data-mestniy-snow')
       && !root.hasAttribute('data-mestniy-suspended') && !document.hidden && !motion.matches
       && scenes.some(el => el.classList.contains('active'));
   }
+  function visibleHeight(scrollOffset = 0) {
+    const navTop = nav && !nav.hidden ? nav.getBoundingClientRect().top - top : Infinity;
+    const edge = foreground ? foreground.getBoundingClientRect().top + scrollOffset - top : Infinity;
+    return Math.max(0, Math.min(height, navTop, edge));
+  }
+  function clipToContent() {
+    const inset = height - Math.min(visibleHeight(), telegram?.viewportHeight || Infinity);
+    if (inset === clipped) return;
+    clipped = inset;
+    surface.style.clipPath = `inset(0 0 ${inset}px 0)`;
+  }
   function layout() {
-    const nav = document.getElementById('bottomNav');
     const box = app.getBoundingClientRect();
-    const w = Math.round(Math.min(innerWidth, box.width || innerWidth));
-    const foreground = document.querySelector('#catalog.active #catalogGrid, #home.active .home-news-shell');
-    const navTop = nav && !nav.hidden ? nav.getBoundingClientRect().top : innerHeight;
-    const h = Math.max(0, Math.round(Math.min(innerHeight, navTop, foreground?.getBoundingClientRect().top ?? innerHeight)));
+    viewportLeft = viewport?.offsetLeft ?? 0;
+    const left = Math.max(box.left, viewportLeft);
+    const w = Math.round(Math.min(box.right, viewportLeft + (viewport?.width ?? innerWidth)) - left);
+    const h = Math.round(Math.min(viewport?.height ?? innerHeight, telegram?.viewportStableHeight || Infinity));
     const dpi = Math.min(devicePixelRatio || 1, 1.5);
     if (w <= 0 || h <= 0) return false;
-    surface.style.left = Math.max(0, box.left) + 'px';
-    if (w === width && h === height && dpi === dpr) return true;
-    width = w; height = h; dpr = dpi;
-    surface.style.width = w + 'px'; surface.style.height = h + 'px';
-    surface.width = Math.round(w * dpi); surface.height = Math.round(h * dpi);
-    ctx.setTransform(dpi, 0, 0, dpi, 0, 0);
-    flakes = Array.from({length: Math.max(12, Math.min(44, Math.round(w * h / 8500)))}, (_, i) => {
+    top = viewport?.offsetTop ?? 0;
+    surface.style.top = `${top}px`;
+    surface.style.left = `${left}px`;
+    const resized = w !== width || h !== height || dpi !== dpr;
+    if (resized) {
+      width = w; height = h; dpr = dpi;
+      surface.style.width = `${w}px`;
+      surface.style.height = `${h}px`;
+      const pixelsWide = Math.round(w * dpi);
+      const pixelsHigh = Math.round(h * dpi);
+      if (surface.width !== pixelsWide) surface.width = pixelsWide;
+      if (surface.height !== pixelsHigh) surface.height = pixelsHigh;
+      ctx.setTransform(dpi, 0, 0, dpi, 0, 0);
+    }
+    const nextScene = scenes.find(el => el.classList.contains('active'));
+    if (!resized && scene === nextScene) return true;
+    scene = nextScene;
+    foreground = scene?.querySelector('#catalogGrid, .home-news-shell');
+    // Use the scene's unscrolled opening to retain its density in the larger field.
+    const opening = Math.max(Math.min(120, height), visibleHeight(window.scrollY));
+    const visibleCount = Math.max(12, Math.min(44, Math.round(width * opening / 8500)));
+    count = Math.round(visibleCount * height / opening);
+    for (let i = flakes.length; i < count; i++) {
       const depth = i % 8 === 0 ? 2 : (i % 3 === 0 ? 1 : 0);
-      return { x:Math.random()*w, y:Math.random()*h, depth, phase:Math.random()*6.28,
+      flakes.push({ x:Math.random()*w, y:Math.random()*h, depth, phase:Math.random()*6.28,
         r:[.72,1.15,1.7][depth] + Math.random()*[.53,.55,.78][depth],
         vy:[19,28,39][depth]+Math.random()*[8,11,13][depth], vx:Math.random()*12-4,
-        alpha:[.54,.69,.82][depth]+Math.random()*.1 };
-    });
+        alpha:[.54,.69,.82][depth]+Math.random()*.1 });
+    }
     return true;
   }
   function animate(now) {
     frame = 0;
     if (!active()) return stop();
+    const needsLayout = layoutDirty;
+    if (needsLayout) {
+      layoutDirty = false;
+      if (!layout()) return stop();
+      surface.setAttribute('data-running','');
+    }
+    if (clipDirty) {
+      clipDirty = false;
+      clipToContent();
+    }
     const dt = prev ? Math.min(.10, (now-prev)/1000) : 0;
     // Draw at ~30fps, using actual elapsed time for consistent speed.
-    if (prev && now-prev < 29) { frame=requestAnimationFrame(animate); return; }
+    if (!needsLayout && prev && now-prev < 29) { frame=requestAnimationFrame(animate); return; }
     prev=now;
     ctx.clearRect(0,0,width,height);
-    for (const p of flakes) {
+    for (let i = 0; i < count; i++) {
+      const p = flakes[i];
       p.phase += dt * (.65 + p.depth*.37);
       p.x += dt * (p.vx + Math.sin(p.phase)*(8+p.depth*3));
       p.y += dt * p.vy;
@@ -71,18 +114,32 @@
   }
   function sync() {
     if (!active()) { stop(); return; }
-    if (!layout()) { stop(); return; }
-    surface.setAttribute('data-running','');
+    layoutDirty = clipDirty = true;
     if (!frame) frame=requestAnimationFrame(animate);
   }
+  function queueClip() { clipDirty = true; }
   const observer = new MutationObserver(sync);
   observer.observe(root, {attributes:true,attributeFilter:['data-mestniy-season','data-mestniy-snow','data-mestniy-suspended']});
   for (const scene of scenes) observer.observe(scene,{attributes:true,attributeFilter:['class','hidden']});
-  const nav=document.getElementById('bottomNav');
   if(nav) observer.observe(nav,{attributes:true,attributeFilter:['hidden','class']});
+  if (window.ResizeObserver) {
+    const boundaries = new ResizeObserver(queueClip);
+    for (const el of [nav, ...document.querySelectorAll('#catalog .search-panel, #home .home-spacer')]) {
+      if (el) boundaries.observe(el);
+    }
+  }
   window.addEventListener('resize', sync,{passive:true});
-  window.addEventListener('scroll', sync,{passive:true});
-  window.visualViewport?.addEventListener('resize', sync,{passive:true});
+  window.addEventListener('scroll', queueClip,{passive:true});
+  viewport?.addEventListener('resize', sync,{passive:true});
+  if (viewport) {
+    viewport.addEventListener('scroll', () => {
+      if (viewport.offsetTop !== top || viewport.offsetLeft !== viewportLeft) sync();
+    }, {passive:true});
+  }
+  telegram?.onEvent?.('viewportChanged', event => {
+    if (event.isStateStable) sync();
+    else queueClip();
+  });
   document.addEventListener('visibilitychange', sync);
   window.addEventListener('pagehide', stop);
   window.addEventListener('pageshow', sync);
