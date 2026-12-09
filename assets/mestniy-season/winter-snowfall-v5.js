@@ -16,19 +16,19 @@
   const flakes = [];
   let frame = 0, prev = 0, width = 0, height = 0, dpr = 0, top = 0, count = 0;
   let viewportLeft = 0;
-  let scene, foreground, layoutDirty = true, clipDirty = true, clipped = -1;
+  let scene, homeNews, layoutDirty = true, clipDirty = true, clipped = -1;
   function active() {
     return root.dataset.mestniySeason === 'fir' && root.hasAttribute('data-mestniy-snow')
       && !root.hasAttribute('data-mestniy-suspended') && !document.hidden && !motion.matches
       && scenes.some(el => el.classList.contains('active'));
   }
-  function visibleHeight(scrollOffset = 0) {
+  function visibleHeight(edge = Infinity) {
     const navTop = nav && !nav.hidden ? nav.getBoundingClientRect().top - top : Infinity;
-    const edge = foreground ? foreground.getBoundingClientRect().top + scrollOffset - top : Infinity;
     return Math.max(0, Math.min(height, navTop, edge));
   }
   function clipToContent() {
-    const inset = height - Math.min(visibleHeight(), telegram?.viewportHeight || Infinity);
+    const edge = homeNews ? homeNews.getBoundingClientRect().top - top : Infinity;
+    const inset = height - Math.min(visibleHeight(edge), telegram?.viewportHeight || Infinity);
     if (inset === clipped) return;
     clipped = inset;
     surface.style.clipPath = `inset(0 0 ${inset}px 0)`;
@@ -58,9 +58,11 @@
     const nextScene = scenes.find(el => el.classList.contains('active'));
     if (!resized && scene === nextScene) return true;
     scene = nextScene;
-    foreground = scene?.querySelector('#catalogGrid, .home-news-shell');
+    homeNews = scene?.querySelector('.home-news-shell');
+    const densityBoundary = homeNews || scene?.querySelector('#catalogGrid');
+    const edgeAtTop = densityBoundary ? densityBoundary.getBoundingClientRect().top + window.scrollY - top : Infinity;
     // Use the scene's unscrolled opening to retain its density in the larger field.
-    const opening = Math.max(Math.min(120, height), visibleHeight(window.scrollY));
+    const opening = Math.max(Math.min(120, height), visibleHeight(edgeAtTop));
     const visibleCount = Math.max(12, Math.min(44, Math.round(width * opening / 8500)));
     count = Math.round(visibleCount * height / opening);
     for (let i = flakes.length; i < count; i++) {
