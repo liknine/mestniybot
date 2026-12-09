@@ -5,20 +5,14 @@
     "brand": "Stussy",
     "name": "Футболка Stussy НОВАЯ",
     "description": "Очень классный широкий фит, футболка абсолютно новая, с этикетками! Все бирки на месте. Размер по бирке: S. Фактический размер: S - M.",
-    "price_byn": 95.0,
+    "price_byn": 120.0,
     "prices": {
-      "BYN": 95.0,
-      "RUB": 2.7,
-      "USD": 35.0,
+      "BYN": 120.0,
+      "RUB": 3500.0,
+      "USD": 45.0,
       "product_type": "stock",
       "condition": "Новое",
-      "extra_photos_url": "https://t.me/mestniystore/8627",
-      "old_price": 120.0,
-      "old_prices": {
-        "BYN": 120.0,
-        "RUB": 3500.0,
-        "USD": 45.0
-      }
+      "extra_photos_url": "https://t.me/mestniystore/8627"
     },
     "sizes": [
       "S-M"
