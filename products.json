@@ -1970,46 +1970,6 @@
     "created_at": "2026-10-02 12:35:26.611892"
   },
   {
-    "id": 447,
-    "category_id": 7,
-    "brand": "stone_island",
-    "name": "Карго штаны Stone Island",
-    "description": "Классные, плотные штаны. Есть два основных кармана спереди, два кармана сзади, и два боковых карго кармана, на левом из которых расположен патч. Продажа с оригинальным патчем. Размер по бирке: W36. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 400.0,
-    "prices": {
-      "BYN": 400.0,
-      "RUB": 11800,
-      "USD": 149,
-      "product_type": "stock",
-      "size_stock": {
-        "L-XL": 1
-      },
-      "condition": "Отличное",
-      "tag_size": "W36",
-      "actual_size_raw": "L - XL",
-      "extra_photos_url": "https://t.me/mestniystore/12234"
-    },
-    "sizes": [
-      "L-XL"
-    ],
-    "size_stock": {
-      "L-XL": 1
-    },
-    "stock": 1,
-    "product_type": "stock",
-    "section": "stock",
-    "condition": "Отличное",
-    "extra_photos_url": "https://t.me/mestniystore/12234",
-    "images": [
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_83c5f6f4.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_e7531e54.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_9c155a69.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_8c938db6.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_99ac27d2.jpg"
-    ],
-    "created_at": "2026-10-05 10:22:37.558981"
-  },
-  {
     "id": 470,
     "category_id": 7,
     "brand": "stone_island",
@@ -4217,5 +4177,45 @@
       "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_aa4dafd1.jpg"
     ],
     "created_at": "2026-12-12 15:47:16.522240"
+  },
+  {
+    "id": 593,
+    "category_id": 7,
+    "brand": "stone_island",
+    "name": "Льняные штаны Stone Island Lino Flax Cargo",
+    "description": "Очень классные, сделаны из дорогого материала, патч находится на поясе, что является редкостью. Винтаж. Размер по бирке: 54. Состояние: Отличное, есть небольшие следы после носок, без нюансов. Оригинал.",
+    "price_byn": 450.0,
+    "prices": {
+      "BYN": 450.0,
+      "RUB": 13200,
+      "USD": 168,
+      "product_type": "stock",
+      "size_stock": {
+        "XL": 1
+      },
+      "condition": "Отличное",
+      "tag_size": "54",
+      "actual_size_raw": "XL",
+      "extra_photos_url": "https://t.me/mestniystore/13116"
+    },
+    "sizes": [
+      "XL"
+    ],
+    "size_stock": {
+      "XL": 1
+    },
+    "stock": 1,
+    "product_type": "stock",
+    "section": "stock",
+    "condition": "Отличное",
+    "extra_photos_url": "https://t.me/mestniystore/13116",
+    "images": [
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_d66f0f08.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_6a754875.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_185f4740.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_91b255f6.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_052426f1.jpg"
+    ],
+    "created_at": "2026-12-12 16:23:47.817130"
   }
 ]
