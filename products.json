@@ -4217,5 +4217,45 @@
       "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_265ae09e.jpg"
     ],
     "created_at": "2026-12-13 08:09:38.169591"
+  },
+  {
+    "id": 595,
+    "category_id": 1,
+    "brand": "lacoste",
+    "name": "Кроссовки Lacoste Spinor",
+    "description": "пары: Футуристичная модель с плавным градиентным переходом от белого к серому и массивной волнистой подошвой. Дышащий текстильный верх дополнен защитной вставкой на мыске, фирменным логотипом сбоку и амортизирующей подошвой по технологии A.D.S для комфорта при ходьбе. Состояние: Идеальное, без каких - либо нюансов / загрязнений, в комплекте с коробкой. Оригинал.",
+    "price_byn": 350.0,
+    "prices": {
+      "BYN": 350.0,
+      "RUB": 10400,
+      "USD": 131,
+      "product_type": "stock",
+      "size_stock": {
+        "44.5": 1
+      },
+      "condition": "Идеальное! Комплект: С коробкой",
+      "tag_size": "44.5 / 28.5 СМ",
+      "actual_size_raw": "28.5 CM",
+      "extra_photos_url": "https://t.me/mestniystoreshoes/238"
+    },
+    "sizes": [
+      "44.5"
+    ],
+    "size_stock": {
+      "44.5": 1
+    },
+    "stock": 1,
+    "product_type": "stock",
+    "section": "stock",
+    "condition": "Идеальное! Комплект: С коробкой",
+    "extra_photos_url": "https://t.me/mestniystoreshoes/238",
+    "images": [
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_d63c0208.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_2c470310.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_f3723f69.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_4f570533.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_b9cbe6c7.jpg"
+    ],
+    "created_at": "2026-12-13 08:23:10.462864"
   }
 ]
