@@ -3579,46 +3579,6 @@
     "created_at": "2026-12-06T13:17:51.325278"
   },
   {
-    "id": 579,
-    "category_id": 6,
-    "brand": "stone_island",
-    "name": "Зип - Худи Stone Island Junior",
-    "description": "Очень классный, приятный, плотный материал. С оригинальным патчем. Все бирки на месте. Размер по бирке: 14/170. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 350.0,
-    "prices": {
-      "BYN": 350.0,
-      "RUB": 10400,
-      "USD": 131,
-      "product_type": "stock",
-      "size_stock": {
-        "S-M": 1
-      },
-      "condition": "Отличное",
-      "tag_size": "14/170",
-      "actual_size_raw": "S-M",
-      "extra_photos_url": "https://t.me/mestniystore/13027"
-    },
-    "sizes": [
-      "S-M"
-    ],
-    "size_stock": {
-      "S-M": 1
-    },
-    "stock": 1,
-    "product_type": "stock",
-    "section": "stock",
-    "condition": "Отличное",
-    "extra_photos_url": "https://t.me/mestniystore/13027",
-    "images": [
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_afa8d3e3.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_1e096691.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_62e21084.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_318d7e53.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_409a4aef.jpg"
-    ],
-    "created_at": "2026-12-06T13:34:16.952261"
-  },
-  {
     "id": 580,
     "category_id": 3,
     "brand": "cp_company",
