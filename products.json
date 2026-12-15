@@ -921,46 +921,6 @@
     "created_at": "2026-08-17T22:33:43.137762"
   },
   {
-    "id": 279,
-    "category_id": 7,
-    "brand": "nike",
-    "name": "Баллоневые штаны Nike Tech Fleece",
-    "description": "Балонневые. Внизу регулируется ширина, из-за замков. На правом колене вышитый логотип. Размер по бирке: L. Состояние: Новых!",
-    "price_byn": 200.0,
-    "prices": {
-      "BYN": 200.0,
-      "RUB": 6200,
-      "USD": 74,
-      "product_type": "stock",
-      "size_stock": {
-        "M": 1
-      },
-      "condition": "Отличное",
-      "tag_size": "L",
-      "actual_size_raw": "М",
-      "extra_photos_url": "https://t.me/mestniystore/11231"
-    },
-    "sizes": [
-      "M"
-    ],
-    "size_stock": {
-      "M": 1
-    },
-    "stock": 1,
-    "product_type": "stock",
-    "section": "stock",
-    "condition": "Отличное",
-    "extra_photos_url": "https://t.me/mestniystore/11231",
-    "images": [
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_a0981584.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_9e4ade47.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_f1f09bc4.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_b6e46692.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_e7f731c3.jpg"
-    ],
-    "created_at": "2026-08-19T12:13:49.151827"
-  },
-  {
     "id": 298,
     "category_id": 6,
     "brand": "stone_island",
