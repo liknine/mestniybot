@@ -3139,46 +3139,6 @@
     "created_at": "2026-11-27T14:46:02.632114"
   },
   {
-    "id": 569,
-    "category_id": 9,
-    "brand": "cp_company",
-    "name": "Шапка C.P. Company Goggle",
-    "description": "Приятный цвет, тянется. Все бирки на месте.Ширина: 28.5 ; Высота: 19. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 350.0,
-    "prices": {
-      "BYN": 350.0,
-      "RUB": 10400,
-      "USD": 131,
-      "product_type": "stock",
-      "size_stock": {
-        "UNI": 1
-      },
-      "condition": "Отличное",
-      "tag_size": "UNI",
-      "actual_size_raw": "UNI",
-      "extra_photos_url": "https://t.me/mestniystore/12966"
-    },
-    "sizes": [
-      "UNI"
-    ],
-    "size_stock": {
-      "UNI": 1
-    },
-    "stock": 1,
-    "product_type": "stock",
-    "section": "stock",
-    "condition": "Отличное",
-    "extra_photos_url": "https://t.me/mestniystore/12966",
-    "images": [
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_3954f1e0.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_38f33f07.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_eda36edc.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_26075043.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_74cdaa1f.jpg"
-    ],
-    "created_at": "2026-11-28T07:03:26.643358"
-  },
-  {
     "id": 570,
     "category_id": 2,
     "brand": "stone_island",
