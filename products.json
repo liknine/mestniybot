@@ -1410,46 +1410,6 @@
     "created_at": "2026-09-17T13:03:27.402925"
   },
   {
-    "id": 401,
-    "category_id": 5,
-    "brand": "burberry",
-    "name": "Футболка Burberry",
-    "description": "Очень классный дизайн за счёт расцветки кармана на груди. Размер по бирке: М. Состояние: Отличное, срезана верхняя бирка, но все остальные на месте, без нюансов. Оригинал.",
-    "price_byn": 200.0,
-    "prices": {
-      "BYN": 200.0,
-      "RUB": 6200,
-      "USD": 74,
-      "product_type": "stock",
-      "size_stock": {
-        "L": 1
-      },
-      "condition": "Отличное",
-      "tag_size": "M",
-      "actual_size_raw": "L",
-      "extra_photos_url": "https://t.me/mestniystore/12009"
-    },
-    "sizes": [
-      "L"
-    ],
-    "size_stock": {
-      "L": 1
-    },
-    "stock": 1,
-    "product_type": "stock",
-    "section": "stock",
-    "condition": "Отличное",
-    "extra_photos_url": "https://t.me/mestniystore/12009",
-    "images": [
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_4acd1e1e.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_4c827957.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_92925cff.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_2cd7f7a9.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_3f6486e5.jpg"
-    ],
-    "created_at": "2026-09-23T12:51:43.047480"
-  },
-  {
     "id": 404,
     "category_id": 5,
     "brand": "burberry",
