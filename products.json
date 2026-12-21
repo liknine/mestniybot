@@ -35,41 +35,6 @@
     "created_at": "2026-07-06T07:44:23"
   },
   {
-    "id": 95,
-    "category_id": 8,
-    "brand": "Weekend Offender",
-    "name": "Шорты Weekend Offender Nylon Metal",
-    "description": "Описание вещи: Очень классные шорты выполненые из нейлон метала, за счёт этого, очень классно переливаются на солнце. Спереди имеют два боковых кармана, металлический логотип. Сзади имеют один карман справа. Внутри на сеточке. Размер по бирке: S. Состояние: Отличное есть совсем минимальные следы после носок, без нюансов. Оригинал.",
-    "price_byn": 120.0,
-    "prices": {
-      "BYN": 120.0,
-      "RUB": 3900,
-      "USD": 44,
-      "product_type": "stock",
-      "condition": "Отличное",
-      "extra_photos_url": "https://t.me/mestniystore/8755"
-    },
-    "sizes": [
-      "S"
-    ],
-    "size_stock": {
-      "S": 1
-    },
-    "stock": 1,
-    "product_type": "stock",
-    "section": "stock",
-    "condition": "Отличное",
-    "extra_photos_url": "https://t.me/mestniystore/8755",
-    "images": [
-      "https://liknine.github.io/mestniybot/images/product_95_17da9e06.jpg",
-      "https://liknine.github.io/mestniybot/images/product_95_5b2c41c9.jpg",
-      "https://liknine.github.io/mestniybot/images/product_95_17fc96a1.jpg",
-      "https://liknine.github.io/mestniybot/images/product_95_4f2a428a.jpg",
-      "https://liknine.github.io/mestniybot/images/product_95_e0abee90.jpg"
-    ],
-    "created_at": "2026-07-06T07:44:23"
-  },
-  {
     "id": 96,
     "category_id": 10,
     "brand": "Eastpak",
