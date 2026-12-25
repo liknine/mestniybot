@@ -1387,11 +1387,11 @@
     "brand": "tommy_hilfiger",
     "name": "Пуховик Tommy Hilfiger",
     "description": "Очень крутой, мягкий, сильно набит пухом. Размер по бирке: М. Спереди в разных цветах, есть два кармана спереди, внутри, на горле флис, есть вышитый логотип на левой части груди, и резиновый логотип на левом рукаве. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 300.0,
+    "price_byn": 150.0,
     "prices": {
-      "BYN": 300.0,
-      "RUB": 9000,
-      "USD": 112,
+      "BYN": 150.0,
+      "RUB": 4800.0,
+      "USD": 56.0,
       "product_type": "stock",
       "size_stock": {
         "M-L": 1
@@ -1399,7 +1399,13 @@
       "condition": "Отличное",
       "tag_size": "M",
       "actual_size_raw": "M - L",
-      "extra_photos_url": "https://t.me/mestniystore/11869"
+      "extra_photos_url": "https://t.me/mestniystore/11869",
+      "old_price": 300.0,
+      "old_prices": {
+        "BYN": 300.0,
+        "RUB": 9000.0,
+        "USD": 112.0
+      }
     },
     "sizes": [
       "M-L"
