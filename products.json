@@ -3577,11 +3577,11 @@
     "brand": "stone_island",
     "name": "Овершот Stone Island Cotton Corduroy",
     "description": "Невероятно крутой материал, переливается, плотный. С двумя кармана на груди. Застёгивается заклёпками. С оригинальным патчем. Все бирки на месте. Состояние: Идеальное, без нюансов, с этикетками в комплекте. Оригинал.",
-    "price_byn": 1000.0,
+    "price_byn": 900.0,
     "prices": {
-      "BYN": 1000.0,
-      "RUB": 28600,
-      "USD": 374,
+      "BYN": 900.0,
+      "RUB": 25800.0,
+      "USD": 337.0,
       "product_type": "stock",
       "size_stock": {
         "XL": 1
@@ -3589,7 +3589,13 @@
       "condition": "Идеальное! ( в комплекте с этикетками )",
       "tag_size": null,
       "actual_size_raw": "XL",
-      "extra_photos_url": "https://t.me/mestniystore/13080"
+      "extra_photos_url": "https://t.me/mestniystore/13080",
+      "old_price": 1000.0,
+      "old_prices": {
+        "BYN": 1000.0,
+        "RUB": 28600.0,
+        "USD": 374.0
+      }
     },
     "sizes": [
       "XL"
