@@ -2244,11 +2244,11 @@
     "brand": "prada",
     "name": "Футболка Prada",
     "description": "Базовая футболка. Имеет карман на груди, и логотип внизу футболки, с правой стороны, резиновый. Размер по бирке: S. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 140.0,
+    "price_byn": 90.0,
     "prices": {
-      "BYN": 140.0,
-      "RUB": 4500,
-      "USD": 52,
+      "BYN": 90.0,
+      "RUB": 3100.0,
+      "USD": 33.0,
       "product_type": "stock",
       "size_stock": {
         "S": 1
@@ -2256,7 +2256,13 @@
       "condition": "Отличное",
       "tag_size": "S",
       "actual_size_raw": "S",
-      "extra_photos_url": "https://t.me/mestniystore/12642"
+      "extra_photos_url": "https://t.me/mestniystore/12642",
+      "old_price": 140.0,
+      "old_prices": {
+        "BYN": 140.0,
+        "RUB": 4500.0,
+        "USD": 52.0
+      }
     },
     "sizes": [
       "S"
