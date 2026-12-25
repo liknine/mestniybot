@@ -939,11 +939,11 @@
     "brand": "stone_island",
     "name": "Худи Stone Island",
     "description": "Очень классная, необычный дизайн за счёт заклёпок на горле. Размер по бирке: S. Срезаны бирки под CLG кодом. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 430.0,
+    "price_byn": 350.0,
     "prices": {
-      "BYN": 430.0,
-      "RUB": 12600.0,
-      "USD": 161.0,
+      "BYN": 350.0,
+      "RUB": 10400.0,
+      "USD": 131.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1
@@ -951,7 +951,13 @@
       "condition": "Отличное",
       "tag_size": "S",
       "actual_size_raw": "М",
-      "extra_photos_url": "https://t.me/mestniystore/11318"
+      "extra_photos_url": "https://t.me/mestniystore/11318",
+      "old_price": 430.0,
+      "old_prices": {
+        "BYN": 430.0,
+        "RUB": 12600.0,
+        "USD": 161.0
+      }
     },
     "sizes": [
       "M"
