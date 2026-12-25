@@ -1940,11 +1940,11 @@
     "brand": "nike",
     "name": "Пуховик Nike",
     "description": "Классный, есть два кармана спереди. На технологии Primaloft. Приятный материал. Размер по бирке: L. Состояние: Идеальное, без нюансов. Оригинал.",
-    "price_byn": 450.0,
+    "price_byn": 360.0,
     "prices": {
-      "BYN": 450.0,
-      "RUB": 13200,
-      "USD": 168,
+      "BYN": 360.0,
+      "RUB": 10700.0,
+      "USD": 134.0,
       "product_type": "stock",
       "size_stock": {
         "L": 1
@@ -1952,7 +1952,13 @@
       "condition": "Идеальное! ( в комплекте с этикеткой )",
       "tag_size": "L",
       "actual_size_raw": "L",
-      "extra_photos_url": "https://t.me/mestniystore/12508"
+      "extra_photos_url": "https://t.me/mestniystore/12508",
+      "old_price": 450.0,
+      "old_prices": {
+        "BYN": 450.0,
+        "RUB": 13200.0,
+        "USD": 168.0
+      }
     },
     "sizes": [
       "L"
