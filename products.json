@@ -1786,11 +1786,11 @@
     "brand": "stone_island",
     "name": "Свитшот Stone Island Junior",
     "description": "Классный, плотный материал. Красивый принт. Белый цвет. Размер по бирке: 14/170. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 210.0,
+    "price_byn": 165.0,
     "prices": {
-      "BYN": 210.0,
-      "RUB": 6400,
-      "USD": 78,
+      "BYN": 165.0,
+      "RUB": 5200.0,
+      "USD": 61.0,
       "product_type": "stock",
       "size_stock": {
         "S-M": 1
@@ -1798,7 +1798,13 @@
       "condition": "Отличное",
       "tag_size": "14/170",
       "actual_size_raw": "S - M",
-      "extra_photos_url": "https://t.me/mestniystore/12462"
+      "extra_photos_url": "https://t.me/mestniystore/12462",
+      "old_price": 210.0,
+      "old_prices": {
+        "BYN": 210.0,
+        "RUB": 6400.0,
+        "USD": 78.0
+      }
     },
     "sizes": [
       "S-M"
