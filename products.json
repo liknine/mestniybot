@@ -2903,11 +2903,11 @@
     "brand": "stone_island",
     "name": "Свитер Stone Island Shadow Project",
     "description": "Приятный материал, тёплый. Размер по бирке: L. Состояние: Отличное, без нюансов. Под CLG кодом срезаны бирки. Оригинал.",
-    "price_byn": 650.0,
+    "price_byn": 600.0,
     "prices": {
-      "BYN": 650.0,
-      "RUB": 19300,
-      "USD": 243,
+      "BYN": 600.0,
+      "RUB": 17400.0,
+      "USD": 224.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1
@@ -2915,7 +2915,13 @@
       "condition": "Отличное",
       "tag_size": "L",
       "actual_size_raw": "M",
-      "extra_photos_url": "https://t.me/mestniystore/12926"
+      "extra_photos_url": "https://t.me/mestniystore/12926",
+      "old_price": 650.0,
+      "old_prices": {
+        "BYN": 650.0,
+        "RUB": 19300.0,
+        "USD": 243.0
+      }
     },
     "sizes": [
       "M"
