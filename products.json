@@ -3299,11 +3299,11 @@
     "brand": "cp_company",
     "name": "Жилетка C.P. Company Garment Dyeing Taylon P",
     "description": "Очень классный, приятный, материал. Очень красивый. Крутой дизайн за счёт множества карманов, высокого горла. Внутри на подкладке. Размер по бирке: 48. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 550.0,
+    "price_byn": 500.0,
     "prices": {
-      "BYN": 550.0,
-      "RUB": 16000,
-      "USD": 205,
+      "BYN": 500.0,
+      "RUB": 14600.0,
+      "USD": 187.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1
@@ -3311,7 +3311,13 @@
       "condition": "Отличное",
       "tag_size": "48",
       "actual_size_raw": "M",
-      "extra_photos_url": "https://t.me/mestniystore/13032"
+      "extra_photos_url": "https://t.me/mestniystore/13032",
+      "old_price": 550.0,
+      "old_prices": {
+        "BYN": 550.0,
+        "RUB": 16000.0,
+        "USD": 205.0
+      }
     },
     "sizes": [
       "M"
