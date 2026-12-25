@@ -1440,11 +1440,11 @@
     "brand": "burberry",
     "name": "Футболка Burberry",
     "description": "Очень классная, приятный материал. Резиновый логотип. Размер по бирке: XS. Состояние: Отличное, есть небольшие следы после носок, без нюансов. Оригинал.",
-    "price_byn": 200.0,
+    "price_byn": 150.0,
     "prices": {
-      "BYN": 200.0,
-      "RUB": 6200,
-      "USD": 74,
+      "BYN": 150.0,
+      "RUB": 4800.0,
+      "USD": 56.0,
       "product_type": "stock",
       "size_stock": {
         "L": 1
@@ -1452,7 +1452,13 @@
       "condition": "Отличное",
       "tag_size": "XS",
       "actual_size_raw": "L",
-      "extra_photos_url": "https://t.me/mestniystore/12024"
+      "extra_photos_url": "https://t.me/mestniystore/12024",
+      "old_price": 200.0,
+      "old_prices": {
+        "BYN": 200.0,
+        "RUB": 6200.0,
+        "USD": 74.0
+      }
     },
     "sizes": [
       "L"
