@@ -1850,11 +1850,11 @@
     "brand": "supreme",
     "name": "Вязанный свитер Supreme",
     "description": "Очень классный, вязанный. Вышитый логотип. Приятный на ощуп, тёплый. Размер по бирке: L. Состояние: Отличное, без нюансов, Оригинал.",
-    "price_byn": 350.0,
+    "price_byn": 300.0,
     "prices": {
-      "BYN": 350.0,
-      "RUB": 10400,
-      "USD": 131,
+      "BYN": 300.0,
+      "RUB": 9000.0,
+      "USD": 112.0,
       "product_type": "stock",
       "size_stock": {
         "L-XL": 1
@@ -1862,7 +1862,13 @@
       "condition": "Отличное",
       "tag_size": "L",
       "actual_size_raw": "L - XL",
-      "extra_photos_url": "https://t.me/mestniystore/12477"
+      "extra_photos_url": "https://t.me/mestniystore/12477",
+      "old_price": 350.0,
+      "old_prices": {
+        "BYN": 350.0,
+        "RUB": 10400.0,
+        "USD": 131.0
+      }
     },
     "sizes": [
       "L-XL"
