@@ -3781,11 +3781,11 @@
     "brand": "by_kilian",
     "name": "Парфюмерная вода Smoking Hot By Kilian",
     "description": "Тёплый, густой и соблазнительный дымно-пряный унисекс-аромат, напоминающий сладкий яблочный кальян и шарлотку с корицей на фоне благородного табака и ванили. Идеально подходит для вечера и прохладного времени года, очень приятные) В комплекте с коробкой. Оригинал.",
-    "price_byn": 750.0,
+    "price_byn": 640.0,
     "prices": {
-      "BYN": 750.0,
-      "RUB": 21600,
-      "USD": 280,
+      "BYN": 640.0,
+      "RUB": 18500.0,
+      "USD": 239.0,
       "product_type": "stock",
       "size_stock": {
         "50 ml": 1
@@ -3793,7 +3793,13 @@
       "condition": "Не указано",
       "tag_size": "50 ml",
       "actual_size_raw": null,
-      "extra_photos_url": "https://t.me/mestniystore/13126"
+      "extra_photos_url": "https://t.me/mestniystore/13126",
+      "old_price": 750.0,
+      "old_prices": {
+        "BYN": 750.0,
+        "RUB": 21600.0,
+        "USD": 280.0
+      }
     },
     "sizes": [
       "50 ml"
