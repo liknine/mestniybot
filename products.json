@@ -2437,11 +2437,11 @@
     "brand": "cp_company",
     "name": "Куртка C.P. Company GD Shell Goggle",
     "description": "Очень классная модель, круто сидит на теле, отталкивает воду некоторое время, есть два кармана спереди, шнурок в капюшоне. Двойной капюшон, один без линз. Состояние: Идеальное, в комплекте с этикетками, линзы в плёнке, без нюансов. Оригинал.",
-    "price_byn": 950.0,
+    "price_byn": 850.0,
     "prices": {
-      "BYN": 950.0,
-      "RUB": 27200,
-      "USD": 355,
+      "BYN": 850.0,
+      "RUB": 24400.0,
+      "USD": 318.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1,
@@ -2450,7 +2450,13 @@
       "condition": "Идеальное! ( в комплекте с этикетками, линзы в плёнке )",
       "tag_size": null,
       "actual_size_raw": "M, L",
-      "extra_photos_url": "https://t.me/mestniystore/12667"
+      "extra_photos_url": "https://t.me/mestniystore/12667",
+      "old_price": 950.0,
+      "old_prices": {
+        "BYN": 950.0,
+        "RUB": 27200.0,
+        "USD": 355.0
+      }
     },
     "sizes": [
       "M",
