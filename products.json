@@ -462,11 +462,11 @@
     "brand": "jordan",
     "name": "Кроссовки Nike x Air Jordan 1 Low",
     "description": "Низкая версия легендарных баскетбольных кроссовок, созданных Майклом Джорданом в 1985 году. Модель сочетает культовый стиль ретро с удобством для ежедневной носки, имеет прочный кожаный или замшевый верх, фирменный логотип Swoosh и амортизирующую подошву.",
-    "price_byn": 270.0,
+    "price_byn": 240.0,
     "prices": {
-      "BYN": 270.0,
-      "RUB": 8100,
-      "USD": 101,
+      "BYN": 240.0,
+      "RUB": 7300.0,
+      "USD": 89.0,
       "product_type": "stock",
       "size_stock": {
         "41": 1,
@@ -475,7 +475,13 @@
       "condition": "Новое",
       "tag_size": "41 / 26 СМ 42 / 26.5 CM 42.5 / 27 СМ",
       "actual_size_raw": "26 CM, 26.5 CM, 27 CM",
-      "extra_photos_url": "https://t.me/mestniystoreshoes/22"
+      "extra_photos_url": "https://t.me/mestniystoreshoes/22",
+      "old_price": 270.0,
+      "old_prices": {
+        "BYN": 270.0,
+        "RUB": 8100.0,
+        "USD": 101.0
+      }
     },
     "sizes": [
       "41",
