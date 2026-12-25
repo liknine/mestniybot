@@ -3525,11 +3525,11 @@
     "brand": "stone_island",
     "name": "Куртка Stone Island Soft Shell - R",
     "description": "Приятный материал, плотный, внутри на флисе. С оригинальным патчем. Размер по бирке: М. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 850.0,
+    "price_byn": 750.0,
     "prices": {
-      "BYN": 850.0,
-      "RUB": 24400,
-      "USD": 318,
+      "BYN": 750.0,
+      "RUB": 21600.0,
+      "USD": 280.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1
@@ -3537,7 +3537,13 @@
       "condition": "Отличное",
       "tag_size": "M",
       "actual_size_raw": "M",
-      "extra_photos_url": "https://t.me/mestniystore/13063"
+      "extra_photos_url": "https://t.me/mestniystore/13063",
+      "old_price": 850.0,
+      "old_prices": {
+        "BYN": 850.0,
+        "RUB": 24400.0,
+        "USD": 318.0
+      }
     },
     "sizes": [
       "M"
