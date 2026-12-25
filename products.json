@@ -2130,11 +2130,11 @@
     "brand": "stone_island",
     "name": "Вязанный свитер Stone Island 2002",
     "description": "Описание вещи: Очень классный, приятный и тёплый материал. Модель 2002 года, таких уже почти нету! С родным, оригинальным патчем. Размер по бирке: XXL. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 500.0,
+    "price_byn": 400.0,
     "prices": {
-      "BYN": 500.0,
-      "RUB": 14600,
-      "USD": 187,
+      "BYN": 400.0,
+      "RUB": 11800.0,
+      "USD": 149.0,
       "product_type": "stock",
       "size_stock": {
         "XL": 1
@@ -2142,7 +2142,13 @@
       "condition": "Отличное",
       "tag_size": "XXL",
       "actual_size_raw": "XL",
-      "extra_photos_url": "https://t.me/mestniystore/12550"
+      "extra_photos_url": "https://t.me/mestniystore/12550",
+      "old_price": 500.0,
+      "old_prices": {
+        "BYN": 500.0,
+        "RUB": 14600.0,
+        "USD": 187.0
+      }
     },
     "sizes": [
       "XL"
