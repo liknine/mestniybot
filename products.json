@@ -3047,11 +3047,11 @@
     "brand": "cp_company",
     "name": "Куртка C.P. Company Garment Dyed Polartec Goggle",
     "description": "Очень классный, приятный и красивый материал, приятный цвет. Внутри очень классный переливающийся нейлон. На системе: Polartec. Размер по бирке: 54. Состояние: Отличное, без нюансов, есть совсем немного царапин на линзах. Оригинал.",
-    "price_byn": 900.0,
+    "price_byn": 800.0,
     "prices": {
-      "BYN": 900.0,
-      "RUB": 25800,
-      "USD": 337,
+      "BYN": 800.0,
+      "RUB": 23000.0,
+      "USD": 299.0,
       "product_type": "stock",
       "size_stock": {
         "L-XL": 1
@@ -3059,7 +3059,13 @@
       "condition": "Отличное",
       "tag_size": "54",
       "actual_size_raw": "L-XL",
-      "extra_photos_url": "https://t.me/mestniystore/12976"
+      "extra_photos_url": "https://t.me/mestniystore/12976",
+      "old_price": 900.0,
+      "old_prices": {
+        "BYN": 900.0,
+        "RUB": 25800.0,
+        "USD": 337.0
+      }
     },
     "sizes": [
       "L-XL"
