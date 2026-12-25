@@ -3943,11 +3943,11 @@
     "brand": "stone_island",
     "name": "Пуховик Stone Island Loom Woven Chambers R - Nylon Down Tc",
     "description": "Очень красивый, классный материал, очень красиво блестит на свету. Очень крутая модель, высокое горло. С оригинальным патчем. Размер по бирке: M. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 1000.0,
+    "price_byn": 930.0,
     "prices": {
-      "BYN": 1000.0,
-      "RUB": 28600,
-      "USD": 374,
+      "BYN": 930.0,
+      "RUB": 26700.0,
+      "USD": 348.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1
@@ -3955,7 +3955,13 @@
       "condition": "Отличное",
       "tag_size": "M",
       "actual_size_raw": "M",
-      "extra_photos_url": "https://t.me/mestniystore/13148"
+      "extra_photos_url": "https://t.me/mestniystore/13148",
+      "old_price": 1000.0,
+      "old_prices": {
+        "BYN": 1000.0,
+        "RUB": 28600.0,
+        "USD": 374.0
+      }
     },
     "sizes": [
       "M"
