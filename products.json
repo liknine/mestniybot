@@ -2512,11 +2512,11 @@
     "brand": "stone_island",
     "name": "Худи Stone Island",
     "description": "Очень приятный, классный и красивый материал. Есть шнурок в капюшоне, карман спереди. Есть совсем минимальные зашитые моменты, фото в комментариях. Размер по бирке: XL. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 400.0,
+    "price_byn": 375.0,
     "prices": {
-      "BYN": 400.0,
-      "RUB": 11800,
-      "USD": 149,
+      "BYN": 375.0,
+      "RUB": 11100.0,
+      "USD": 140.0,
       "product_type": "stock",
       "size_stock": {
         "XL": 1
@@ -2524,7 +2524,13 @@
       "condition": "Очень хорошее",
       "tag_size": "XL",
       "actual_size_raw": "XL",
-      "extra_photos_url": "https://t.me/mestniystore/12796"
+      "extra_photos_url": "https://t.me/mestniystore/12796",
+      "old_price": 400.0,
+      "old_prices": {
+        "BYN": 400.0,
+        "RUB": 11800.0,
+        "USD": 149.0
+      }
     },
     "sizes": [
       "XL"
