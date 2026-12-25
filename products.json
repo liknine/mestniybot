@@ -386,11 +386,11 @@
     "brand": "carhartt",
     "name": "Штаны Carhartt",
     "description": "Приятные штаны от Carhartt. Очень приятный цвет, имеют кожаный логотип на заднем правом кармане, также имеют два кармана спереди, и два кармана сзади. Размер по бирке: 32х34. Все бирки на месте. Состояние: Отличное, без нюансов.",
-    "price_byn": 80.0,
+    "price_byn": 40.0,
     "prices": {
-      "BYN": 80.0,
-      "RUB": 2700,
-      "USD": 29,
+      "BYN": 40.0,
+      "RUB": 1700.0,
+      "USD": 14.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1
@@ -398,7 +398,13 @@
       "condition": "Отличное",
       "tag_size": "32х34",
       "actual_size_raw": "M",
-      "extra_photos_url": "https://t.me/mestniystore/11163"
+      "extra_photos_url": "https://t.me/mestniystore/11163",
+      "old_price": 80.0,
+      "old_prices": {
+        "BYN": 80.0,
+        "RUB": 2700.0,
+        "USD": 29.0
+      }
     },
     "sizes": [
       "M"
