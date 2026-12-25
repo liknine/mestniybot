@@ -2295,11 +2295,11 @@
     "brand": "cp_company",
     "name": "Овершот C.P. Company",
     "description": "Очень приятный материал, плотный, есть два кармана спереди. Размер по бирке: S. Состояние: Отлтчное, без нюансов. Оригинал.",
-    "price_byn": 350.0,
+    "price_byn": 300.0,
     "prices": {
-      "BYN": 350.0,
-      "RUB": 10400,
-      "USD": 131,
+      "BYN": 300.0,
+      "RUB": 9000.0,
+      "USD": 112.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1
@@ -2307,7 +2307,13 @@
       "condition": "Отличное",
       "tag_size": "S",
       "actual_size_raw": "M",
-      "extra_photos_url": "https://t.me/mestniystore/12652"
+      "extra_photos_url": "https://t.me/mestniystore/12652",
+      "old_price": 350.0,
+      "old_prices": {
+        "BYN": 350.0,
+        "RUB": 10400.0,
+        "USD": 131.0
+      }
     },
     "sizes": [
       "M"
