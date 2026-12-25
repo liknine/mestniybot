@@ -1496,11 +1496,11 @@
     "brand": "carhartt",
     "name": "Джинсы Carhartt",
     "description": "Светлая джинса. Имеют два кармана сзади. Три кармана спереди. Размер по бирке: 31. Состояние: Отличное, есть небольшие следы после носок, без нюансов. Оригинал.",
-    "price_byn": 120.0,
+    "price_byn": 90.0,
     "prices": {
-      "BYN": 120.0,
-      "RUB": 3900,
-      "USD": 44,
+      "BYN": 90.0,
+      "RUB": 3100.0,
+      "USD": 33.0,
       "product_type": "stock",
       "size_stock": {
         "S-M": 1
@@ -1508,7 +1508,13 @@
       "condition": "Отличное",
       "tag_size": "31",
       "actual_size_raw": "S - M",
-      "extra_photos_url": "https://t.me/mestniystore/12049"
+      "extra_photos_url": "https://t.me/mestniystore/12049",
+      "old_price": 120.0,
+      "old_prices": {
+        "BYN": 120.0,
+        "RUB": 3900.0,
+        "USD": 44.0
+      }
     },
     "sizes": [
       "S-M"
