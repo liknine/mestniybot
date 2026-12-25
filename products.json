@@ -1954,11 +1954,11 @@
     "brand": "jordan",
     "name": "Пуховик Jordan Nylon",
     "description": "Классный, красиво переливается за счёт материала. Высокое горло, на заклёпках. Есть два кармана спереди. Размер по бирке: XL. Состояние: Отличное, есть минимальные следы после носок, минимально грязноват внизу внутри, не заметно. Оригинал.",
-    "price_byn": 350.0,
+    "price_byn": 210.0,
     "prices": {
-      "BYN": 350.0,
-      "RUB": 10400,
-      "USD": 131,
+      "BYN": 210.0,
+      "RUB": 6400.0,
+      "USD": 78.0,
       "product_type": "stock",
       "size_stock": {
         "L-XL": 1
@@ -1966,7 +1966,13 @@
       "condition": "Отличное",
       "tag_size": "XL",
       "actual_size_raw": "L",
-      "extra_photos_url": "https://t.me/mestniystore/12503"
+      "extra_photos_url": "https://t.me/mestniystore/12503",
+      "old_price": 350.0,
+      "old_prices": {
+        "BYN": 350.0,
+        "RUB": 10400.0,
+        "USD": 131.0
+      }
     },
     "sizes": [
       "L-XL"
