@@ -3603,11 +3603,11 @@
     "brand": "stone_island",
     "name": "Карго штаны Stone Island Cotton Combat",
     "description": "Классные, плотные штаны. Есть два основных кармана спереди, два кармана сзади, и два боковых карго кармана, на левом из которых расположен патч. Продажа с оригинальным патчем. Размер по бирке: W36. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 400.0,
+    "price_byn": 350.0,
     "prices": {
-      "BYN": 400.0,
-      "RUB": 11800,
-      "USD": 149,
+      "BYN": 350.0,
+      "RUB": 10400.0,
+      "USD": 131.0,
       "product_type": "stock",
       "size_stock": {
         "L-XL": 1
@@ -3615,7 +3615,13 @@
       "condition": "Отличное",
       "tag_size": "W36",
       "actual_size_raw": "L-XL",
-      "extra_photos_url": "https://t.me/mestniystore/13111"
+      "extra_photos_url": "https://t.me/mestniystore/13111",
+      "old_price": 400.0,
+      "old_prices": {
+        "BYN": 400.0,
+        "RUB": 11800.0,
+        "USD": 149.0
+      }
     },
     "sizes": [
       "L-XL"
