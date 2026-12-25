@@ -3257,11 +3257,11 @@
     "brand": "polo_ralph_lauren",
     "name": "Шапка Polo Ralph Lauren Bear",
     "description": "Очень классный, приятный материал. Тянется. Красивый вышитый логотип. Все бирки на месте. Ширина: 23.5 ; Высота: 23.5. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 150.0,
+    "price_byn": 110.0,
     "prices": {
-      "BYN": 150.0,
-      "RUB": 4800,
-      "USD": 56,
+      "BYN": 110.0,
+      "RUB": 3600.0,
+      "USD": 41.0,
       "product_type": "stock",
       "size_stock": {
         "UNI": 1
@@ -3269,7 +3269,13 @@
       "condition": "Отличное",
       "tag_size": "UNI",
       "actual_size_raw": "UNI",
-      "extra_photos_url": "https://t.me/mestniystore/13017"
+      "extra_photos_url": "https://t.me/mestniystore/13017",
+      "old_price": 150.0,
+      "old_prices": {
+        "BYN": 150.0,
+        "RUB": 4800.0,
+        "USD": 56.0
+      }
     },
     "sizes": [
       "UNI"
