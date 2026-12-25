@@ -2666,11 +2666,11 @@
     "brand": "stone_island",
     "name": "Худи Stone Island",
     "description": "Очень классный, приятный и плотный материал. Капюшон со шнурком. Спереди есть карман. Размер по бирке: M. Состояние: Идеальное, в комплекте с этикеткой, без нюансов. Оригинал.",
-    "price_byn": 600.0,
+    "price_byn": 560.0,
     "prices": {
-      "BYN": 600.0,
-      "RUB": 17400,
-      "USD": 224,
+      "BYN": 560.0,
+      "RUB": 16300.0,
+      "USD": 209.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1
@@ -2678,7 +2678,13 @@
       "condition": "Идеальное! ( В комплекте с этикеткой )",
       "tag_size": "M",
       "actual_size_raw": "M",
-      "extra_photos_url": "https://t.me/mestniystore/12806"
+      "extra_photos_url": "https://t.me/mestniystore/12806",
+      "old_price": 600.0,
+      "old_prices": {
+        "BYN": 600.0,
+        "RUB": 17400.0,
+        "USD": 224.0
+      }
     },
     "sizes": [
       "M"
