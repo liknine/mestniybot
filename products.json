@@ -1738,11 +1738,11 @@
     "brand": "stone_island",
     "name": "Шорты Stone Island Junior",
     "description": "Описание вещи: Абсолютно новые. Очень приятный цвет, необычный дизайн в виде вышитого логотипа на левой калоши. Размер по бирке: 14/170. Состояние: Идеальное, в комплекте с этикеткой. Оригинал.",
-    "price_byn": 230.0,
+    "price_byn": 150.0,
     "prices": {
-      "BYN": 230.0,
-      "RUB": 7000,
-      "USD": 86,
+      "BYN": 150.0,
+      "RUB": 4800.0,
+      "USD": 56.0,
       "product_type": "stock",
       "size_stock": {
         "XS-S": 1
@@ -1750,7 +1750,13 @@
       "condition": "Отличное",
       "tag_size": "14/170",
       "actual_size_raw": "XS - S",
-      "extra_photos_url": "https://t.me/mestniystore/12198"
+      "extra_photos_url": "https://t.me/mestniystore/12198",
+      "old_price": 230.0,
+      "old_prices": {
+        "BYN": 230.0,
+        "RUB": 7000.0,
+        "USD": 86.0
+      }
     },
     "sizes": [
       "XS-S"
