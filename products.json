@@ -2478,11 +2478,11 @@
     "brand": "moncler",
     "name": "Футболка Moncler",
     "description": "Абсолютно новая. Очень приятный цвет и материал. Очень классный дизайн. Размер по бирке: L. Состояние: Идеальное, с этикетками. Оригинал.",
-    "price_byn": 200.0,
+    "price_byn": 150.0,
     "prices": {
-      "BYN": 200.0,
-      "RUB": 6200,
-      "USD": 74,
+      "BYN": 150.0,
+      "RUB": 4800.0,
+      "USD": 56.0,
       "product_type": "stock",
       "size_stock": {
         "M-L": 1
@@ -2490,7 +2490,13 @@
       "condition": "Идеальное! ( в комплекте с этикетками )",
       "tag_size": "L",
       "actual_size_raw": "М - L",
-      "extra_photos_url": "https://t.me/mestniystore/12678"
+      "extra_photos_url": "https://t.me/mestniystore/12678",
+      "old_price": 200.0,
+      "old_prices": {
+        "BYN": 200.0,
+        "RUB": 6200.0,
+        "USD": 74.0
+      }
     },
     "sizes": [
       "M-L"
