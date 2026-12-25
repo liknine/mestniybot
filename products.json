@@ -2198,11 +2198,11 @@
     "brand": "cp_company",
     "name": "Жилетка C.P. Company Nada Shell",
     "description": "Очень крутая, приятный материал. Нереально крутой цвет. На технологии Primaloft. Состояние: Идеальное! Линза в плёнке, в комплекте с этикетками. Оригинал.",
-    "price_byn": 750.0,
+    "price_byn": 670.0,
     "prices": {
-      "BYN": 750.0,
-      "RUB": 21600,
-      "USD": 280,
+      "BYN": 670.0,
+      "RUB": 19400.0,
+      "USD": 250.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1,
@@ -2211,7 +2211,13 @@
       "condition": "Идеальное! ( в комплекте с этикетками, линза в плёнке )",
       "tag_size": null,
       "actual_size_raw": "M, L",
-      "extra_photos_url": "https://t.me/mestniystore/12647"
+      "extra_photos_url": "https://t.me/mestniystore/12647",
+      "old_price": 750.0,
+      "old_prices": {
+        "BYN": 750.0,
+        "RUB": 21600.0,
+        "USD": 280.0
+      }
     },
     "sizes": [
       "M",
