@@ -2680,11 +2680,11 @@
     "brand": "cp_company",
     "name": "Бомбер C.P. Company Nycra",
     "description": "Очень приятный, классный и красивый материал. Очень классно переливается, особенно на солнце. Крутой фит. Размер по бирке: 52. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 600.0,
+    "price_byn": 500.0,
     "prices": {
-      "BYN": 600.0,
-      "RUB": 17400,
-      "USD": 224,
+      "BYN": 500.0,
+      "RUB": 14600.0,
+      "USD": 187.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1
@@ -2692,7 +2692,13 @@
       "condition": "Отличное",
       "tag_size": "52",
       "actual_size_raw": "M",
-      "extra_photos_url": "https://t.me/mestniystore/12791"
+      "extra_photos_url": "https://t.me/mestniystore/12791",
+      "old_price": 600.0,
+      "old_prices": {
+        "BYN": 600.0,
+        "RUB": 17400.0,
+        "USD": 224.0
+      }
     },
     "sizes": [
       "M"
