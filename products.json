@@ -1614,11 +1614,11 @@
     "brand": "stone_island",
     "name": "Худи Stone Island",
     "description": "Очень классный, приятный материал. Есть карман спереди. С оригинальным патчем. Размер по бирке: М. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 430.0,
+    "price_byn": 350.0,
     "prices": {
-      "BYN": 430.0,
-      "RUB": 12600,
-      "USD": 161,
+      "BYN": 350.0,
+      "RUB": 10400.0,
+      "USD": 131.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1
@@ -1626,7 +1626,13 @@
       "condition": "Отличное",
       "tag_size": "M",
       "actual_size_raw": "M",
-      "extra_photos_url": "https://t.me/mestniystore/12182"
+      "extra_photos_url": "https://t.me/mestniystore/12182",
+      "old_price": 430.0,
+      "old_prices": {
+        "BYN": 430.0,
+        "RUB": 12600.0,
+        "USD": 161.0
+      }
     },
     "sizes": [
       "M"
