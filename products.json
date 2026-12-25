@@ -1794,11 +1794,11 @@
     "brand": "stone_island",
     "name": "Карго шорты Stone Island",
     "description": "Классные, плотный материал. Продажа с оригинальным патчем. Размер по бирке: W31. Состояние: Отличное, есть небольшие следы после носок, без нюансов. Оригинал.",
-    "price_byn": 350.0,
+    "price_byn": 250.0,
     "prices": {
-      "BYN": 350.0,
-      "RUB": 10400,
-      "USD": 131,
+      "BYN": 250.0,
+      "RUB": 7600.0,
+      "USD": 93.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1
@@ -1806,7 +1806,13 @@
       "condition": "Отличное",
       "tag_size": "W31",
       "actual_size_raw": "M",
-      "extra_photos_url": "https://t.me/mestniystore/12385"
+      "extra_photos_url": "https://t.me/mestniystore/12385",
+      "old_price": 350.0,
+      "old_prices": {
+        "BYN": 350.0,
+        "RUB": 10400.0,
+        "USD": 131.0
+      }
     },
     "sizes": [
       "M"
