@@ -81,14 +81,20 @@
     "brand": "Weekend Offender",
     "name": "Панама Weekend Offender",
     "description": "Описание вещи: Легендарна расцветка клетки. Очень классная. Состояние: Идеальное, в комплекте с этикеткой. Оригинал.",
-    "price_byn": 120.0,
+    "price_byn": 60.0,
     "prices": {
-      "BYN": 120.0,
-      "RUB": 3900.0,
-      "USD": 44.0,
+      "BYN": 60.0,
+      "RUB": 2200.0,
+      "USD": 22.0,
       "product_type": "stock",
       "condition": "Отличное",
-      "extra_photos_url": "https://t.me/mestniystore/9178"
+      "extra_photos_url": "https://t.me/mestniystore/9178",
+      "old_price": 120.0,
+      "old_prices": {
+        "BYN": 120.0,
+        "RUB": 3900.0,
+        "USD": 44.0
+      }
     },
     "sizes": [
       "ONE SIZE"
