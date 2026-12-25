@@ -695,11 +695,11 @@
     "brand": "raf_simons",
     "name": "Кроссовки Raf Simons Ultrasceptre",
     "description": "Брендинг: Четкая надпись RAF SIMONS на внешней пластиковой плашке в области пятки. Фирменный логотип на язычках обоих кроссовок. Детали: Яркие зеленые глянцевые и матовые полосы/акценты вдоль боковин и на пятке.",
-    "price_byn": 600.0,
+    "price_byn": 400.0,
     "prices": {
-      "BYN": 600.0,
-      "RUB": 17400,
-      "USD": 224,
+      "BYN": 400.0,
+      "RUB": 11800.0,
+      "USD": 149.0,
       "product_type": "stock",
       "size_stock": {
         "40": 1
@@ -707,7 +707,13 @@
       "condition": "Отличное",
       "tag_size": "40 / 26 СМ",
       "actual_size_raw": "26 CM",
-      "extra_photos_url": "https://t.me/mestniystoreshoes/77"
+      "extra_photos_url": "https://t.me/mestniystoreshoes/77",
+      "old_price": 600.0,
+      "old_prices": {
+        "BYN": 600.0,
+        "RUB": 17400.0,
+        "USD": 224.0
+      }
     },
     "sizes": [
       "40"
