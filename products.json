@@ -2450,11 +2450,11 @@
     "brand": "a_bathing_ape",
     "name": "Футболка A Bathing Ape",
     "description": "Очень классная, красивый принт. Крутой дизайн. Плотная. Размер по бирке: L. Состояние: Отличное, без нюансов, Оригинал.",
-    "price_byn": 150.0,
+    "price_byn": 110.0,
     "prices": {
-      "BYN": 150.0,
-      "RUB": 4700,
-      "USD": 56,
+      "BYN": 110.0,
+      "RUB": 3600.0,
+      "USD": 41.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1
@@ -2462,7 +2462,13 @@
       "condition": "Отличное",
       "tag_size": "L",
       "actual_size_raw": "M",
-      "extra_photos_url": "https://t.me/mestniystore/12683"
+      "extra_photos_url": "https://t.me/mestniystore/12683",
+      "old_price": 150.0,
+      "old_prices": {
+        "BYN": 150.0,
+        "RUB": 4700.0,
+        "USD": 56.0
+      }
     },
     "sizes": [
       "M"
