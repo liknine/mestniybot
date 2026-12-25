@@ -2206,11 +2206,11 @@
     "brand": "fred_perry",
     "name": "Футболка Fred Perry",
     "description": "Очень классная, приятный материал. Крутой дизайн за счёт необычных лампасов по рукавам, и пришитого логотипа на груди. Логотип на груди и лампасы - рефлективные. Размер по бирке: XL. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 85.0,
+    "price_byn": 55.0,
     "prices": {
-      "BYN": 85.0,
-      "RUB": 2900,
-      "USD": 31,
+      "BYN": 55.0,
+      "RUB": 2100.0,
+      "USD": 20.0,
       "product_type": "stock",
       "size_stock": {
         "XL": 1
@@ -2218,7 +2218,13 @@
       "condition": "Отличное",
       "tag_size": "XL",
       "actual_size_raw": "XL",
-      "extra_photos_url": "https://t.me/mestniystore/12556"
+      "extra_photos_url": "https://t.me/mestniystore/12556",
+      "old_price": 85.0,
+      "old_prices": {
+        "BYN": 85.0,
+        "RUB": 2900.0,
+        "USD": 31.0
+      }
     },
     "sizes": [
       "XL"
