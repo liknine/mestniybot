@@ -1281,11 +1281,11 @@
     "brand": "cp_company",
     "name": "Куртка C.P. Company Nycra - R",
     "description": "Очень классная, необычный дизайн за счёт материала, он как нейлон. Есть два кармана спереди, и карман на рукаве, на котором линза. Размер по бирке: 48. Состояние: Отличное, без нюансов, линза в плёнке. Оригинал.",
-    "price_byn": 600.0,
+    "price_byn": 520.0,
     "prices": {
-      "BYN": 600.0,
-      "RUB": 17400,
-      "USD": 224,
+      "BYN": 520.0,
+      "RUB": 15200.0,
+      "USD": 194.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1
@@ -1293,7 +1293,13 @@
       "condition": "Отличное! ( Линза в плёнке )",
       "tag_size": "48",
       "actual_size_raw": "M",
-      "extra_photos_url": "https://t.me/mestniystore/11821"
+      "extra_photos_url": "https://t.me/mestniystore/11821",
+      "old_price": 600.0,
+      "old_prices": {
+        "BYN": 600.0,
+        "RUB": 17400.0,
+        "USD": 224.0
+      }
     },
     "sizes": [
       "M"
