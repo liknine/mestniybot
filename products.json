@@ -965,11 +965,11 @@
     "brand": "new_balance",
     "name": "Кроссовки New Balance 408",
     "description": "Основные детали: Модель: New Balance 408 (номер модели указан на боковой панели ближе к пятке). Цветовая гамма: Белая основа с серыми (серебристыми) элементами и тёмно-синей (Navy) отделкой вокруг логотипа, воротника и на деталях носка. Материалы: Комбинация дышащей текстильной сетки и синтетических/кожаных накладок.",
-    "price_byn": 320.0,
+    "price_byn": 240.0,
     "prices": {
-      "BYN": 320.0,
-      "RUB": 9500,
-      "USD": 119,
+      "BYN": 240.0,
+      "RUB": 7300.0,
+      "USD": 89.0,
       "product_type": "stock",
       "size_stock": {
         "42": 1,
@@ -979,7 +979,13 @@
       "condition": "Новое",
       "tag_size": "42 / 26.5 СМ 42.5 / 27 СМ 43 / 27.5 СМ",
       "actual_size_raw": "26.5 CM, 27 CM, 27.5 CM",
-      "extra_photos_url": "https://t.me/mestniystoreshoes/133"
+      "extra_photos_url": "https://t.me/mestniystoreshoes/133",
+      "old_price": 320.0,
+      "old_prices": {
+        "BYN": 320.0,
+        "RUB": 9500.0,
+        "USD": 119.0
+      }
     },
     "sizes": [
       "42",
