@@ -3035,11 +3035,11 @@
     "brand": "cp_company",
     "name": "Зип - Худи C.P. Company",
     "description": "Приятный цвет, плотный и классный материал. Размер по бирке: XL. Состояние: Отличное, есть царапины на линзах, без нюансов. Оригинал.",
-    "price_byn": 400.0,
+    "price_byn": 380.0,
     "prices": {
-      "BYN": 400.0,
-      "RUB": 11800,
-      "USD": 149,
+      "BYN": 380.0,
+      "RUB": 11200.0,
+      "USD": 142.0,
       "product_type": "stock",
       "size_stock": {
         "XL": 1
@@ -3047,7 +3047,13 @@
       "condition": "Отличное",
       "tag_size": "XL",
       "actual_size_raw": "XL",
-      "extra_photos_url": "https://t.me/mestniystore/12946"
+      "extra_photos_url": "https://t.me/mestniystore/12946",
+      "old_price": 400.0,
+      "old_prices": {
+        "BYN": 400.0,
+        "RUB": 11800.0,
+        "USD": 149.0
+      }
     },
     "sizes": [
       "XL"
