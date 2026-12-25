@@ -2216,11 +2216,11 @@
     "brand": "stone_island",
     "name": "Худи Stone Island Dust Colour",
     "description": "Очень крутой дизайн, за счёт своего окраса. Есть карман спереди, на замочке. С оригинальным патчем. Размер по бирке: XL. Есть шнурок в капюшоне. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 650.0,
+    "price_byn": 600.0,
     "prices": {
-      "BYN": 650.0,
-      "RUB": 18800,
-      "USD": 243,
+      "BYN": 600.0,
+      "RUB": 17400.0,
+      "USD": 224.0,
       "product_type": "stock",
       "size_stock": {
         "XL": 1
@@ -2228,7 +2228,13 @@
       "condition": "Отличное",
       "tag_size": "XL",
       "actual_size_raw": "XL",
-      "extra_photos_url": "https://t.me/mestniystore/12622"
+      "extra_photos_url": "https://t.me/mestniystore/12622",
+      "old_price": 650.0,
+      "old_prices": {
+        "BYN": 650.0,
+        "RUB": 18800.0,
+        "USD": 243.0
+      }
     },
     "sizes": [
       "XL"
