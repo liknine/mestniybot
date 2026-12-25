@@ -1612,11 +1612,11 @@
     "brand": "jordan",
     "name": "Сумка Jordan",
     "description": "Описание вещи: Классная, приятная, необычный дизайн, за счёт монограмма. Есть дополнительный карман внутри. Размер: Ширина: 22.9 ; Высота: 17.8 ; Толщина: 8.9 ; Состояние: Идеальное! С этикетками. Оригинал.",
-    "price_byn": 200.0,
+    "price_byn": 170.0,
     "prices": {
-      "BYN": 200.0,
-      "RUB": 6200,
-      "USD": 74,
+      "BYN": 170.0,
+      "RUB": 5300.0,
+      "USD": 63.0,
       "product_type": "stock",
       "size_stock": {
         "ONE SIZE": 1
@@ -1624,7 +1624,13 @@
       "condition": "Отличное",
       "tag_size": "ONE SIZE ( 22.9х17.8х8.9 )",
       "actual_size_raw": "22.9х17.8х8.9",
-      "extra_photos_url": "https://t.me/mestniystore/12097"
+      "extra_photos_url": "https://t.me/mestniystore/12097",
+      "old_price": 200.0,
+      "old_prices": {
+        "BYN": 200.0,
+        "RUB": 6200.0,
+        "USD": 74.0
+      }
     },
     "sizes": [
       "ONE SIZE"
