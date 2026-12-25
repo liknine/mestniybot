@@ -809,11 +809,11 @@
     "brand": "raf_simons",
     "name": "Кроссовки Adidas x Raf Simons Ozweego Replicant",
     "description": "Основные характеристики и детали: Фирменный многослойный футуристичный дизайн с боковыми вырезами. Видимая надпись «RAF» на внутренней стельке/подкладке. Объемная подошва с технологией амортизации adiprene®. Комбинация материалов: текстильная сетка, кожа и глянцевые полимерные элементы.",
-    "price_byn": 750.0,
+    "price_byn": 500.0,
     "prices": {
-      "BYN": 750.0,
-      "RUB": 21600,
-      "USD": 280,
+      "BYN": 500.0,
+      "RUB": 14600.0,
+      "USD": 187.0,
       "product_type": "stock",
       "size_stock": {
         "41": 1
@@ -821,7 +821,13 @@
       "condition": "Новых",
       "tag_size": "41 / 26 СМ",
       "actual_size_raw": "26 CM",
-      "extra_photos_url": "https://t.me/mestniystoreshoes/103"
+      "extra_photos_url": "https://t.me/mestniystoreshoes/103",
+      "old_price": 750.0,
+      "old_prices": {
+        "BYN": 750.0,
+        "RUB": 21600.0,
+        "USD": 280.0
+      }
     },
     "sizes": [
       "41"
