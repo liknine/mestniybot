@@ -1908,11 +1908,11 @@
     "brand": "cp_company",
     "name": "Шорты C.P. Company",
     "description": "Классные, плотный и приятный материал. Размер по бирке: М. Есть шнурки, для утягивания пояса. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 220.0,
+    "price_byn": 150.0,
     "prices": {
-      "BYN": 220.0,
-      "RUB": 6700,
-      "USD": 82,
+      "BYN": 150.0,
+      "RUB": 4800.0,
+      "USD": 56.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1
@@ -1920,7 +1920,13 @@
       "condition": "Отличное",
       "tag_size": "M",
       "actual_size_raw": "M",
-      "extra_photos_url": "https://t.me/mestniystore/12487"
+      "extra_photos_url": "https://t.me/mestniystore/12487",
+      "old_price": 220.0,
+      "old_prices": {
+        "BYN": 220.0,
+        "RUB": 6700.0,
+        "USD": 82.0
+      }
     },
     "sizes": [
       "M"
