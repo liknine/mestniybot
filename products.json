@@ -2995,11 +2995,11 @@
     "brand": "stone_island",
     "name": "Пуховик Stone Island Garment Dyed Crinkle Reps R - Nylon",
     "description": "Очень классный, приятный и красивый материал, приятный цвет. Есть множество карманов и утяжек. С оригинальным патчем. Размер по бирке: S, но большемерит на M. Классно сидит на теле. Состояние: Отличное, без каких - либо нюансов. Оригинал.",
-    "price_byn": 1500.0,
+    "price_byn": 1300.0,
     "prices": {
-      "BYN": 1500.0,
-      "RUB": 42700,
-      "USD": 561,
+      "BYN": 1300.0,
+      "RUB": 37100.0,
+      "USD": 486.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1
@@ -3007,7 +3007,13 @@
       "condition": "Отличное",
       "tag_size": "S, но большемерит на M",
       "actual_size_raw": "M",
-      "extra_photos_url": "https://t.me/mestniystore/12971"
+      "extra_photos_url": "https://t.me/mestniystore/12971",
+      "old_price": 1500.0,
+      "old_prices": {
+        "BYN": 1500.0,
+        "RUB": 42700.0,
+        "USD": 561.0
+      }
     },
     "sizes": [
       "M"
