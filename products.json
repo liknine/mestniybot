@@ -2263,11 +2263,11 @@
     "brand": "stone_island",
     "name": "Овершот Stone island",
     "description": "Очень приятный материал, цвет очень классный, как керамика, есть карман на груди. С оригинальным патчем. Размер по бирке: XL. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 550.0,
+    "price_byn": 500.0,
     "prices": {
-      "BYN": 550.0,
-      "RUB": 16000,
-      "USD": 205,
+      "BYN": 500.0,
+      "RUB": 14600.0,
+      "USD": 187.0,
       "product_type": "stock",
       "size_stock": {
         "XL": 1
@@ -2275,7 +2275,13 @@
       "condition": "Отличное",
       "tag_size": "XL",
       "actual_size_raw": "XL",
-      "extra_photos_url": "https://t.me/mestniystore/12657"
+      "extra_photos_url": "https://t.me/mestniystore/12657",
+      "old_price": 550.0,
+      "old_prices": {
+        "BYN": 550.0,
+        "RUB": 16000.0,
+        "USD": 205.0
+      }
     },
     "sizes": [
       "XL"
