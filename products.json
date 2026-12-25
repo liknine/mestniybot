@@ -1742,11 +1742,11 @@
     "brand": "burberry",
     "name": "Футболка Burberry",
     "description": "Очень классный дизайн за счёт вышитого логотипа на груди. Размер по бирке: S. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 200.0,
+    "price_byn": 150.0,
     "prices": {
-      "BYN": 200.0,
-      "RUB": 6200,
-      "USD": 74,
+      "BYN": 150.0,
+      "RUB": 4800.0,
+      "USD": 56.0,
       "product_type": "stock",
       "size_stock": {
         "S-M": 1
@@ -1754,7 +1754,13 @@
       "condition": "Отличное",
       "tag_size": "S",
       "actual_size_raw": "S - M",
-      "extra_photos_url": "https://t.me/mestniystore/12203"
+      "extra_photos_url": "https://t.me/mestniystore/12203",
+      "old_price": 200.0,
+      "old_prices": {
+        "BYN": 200.0,
+        "RUB": 6200.0,
+        "USD": 74.0
+      }
     },
     "sizes": [
       "S-M"
