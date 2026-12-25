@@ -861,11 +861,11 @@
     "brand": "new_balance",
     "name": "Кроссовки New Balance 530",
     "description": "Материалы: дышащая сетка (mesh) с накладками из синтетической кожи и металлизированных (серебристых) элементов. Технология: подошва с амортизацией ABZORB, обеспечивающая комфорт при ходьбе и беге.",
-    "price_byn": 350.0,
+    "price_byn": 270.0,
     "prices": {
-      "BYN": 350.0,
-      "RUB": 10400,
-      "USD": 131,
+      "BYN": 270.0,
+      "RUB": 8100.0,
+      "USD": 101.0,
       "product_type": "stock",
       "size_stock": {
         "42.5": 1
@@ -873,7 +873,13 @@
       "condition": "Новые",
       "tag_size": "42.5 / 27 СМ",
       "actual_size_raw": "27 CM",
-      "extra_photos_url": "https://t.me/mestniystoreshoes/113"
+      "extra_photos_url": "https://t.me/mestniystoreshoes/113",
+      "old_price": 350.0,
+      "old_prices": {
+        "BYN": 350.0,
+        "RUB": 10400.0,
+        "USD": 131.0
+      }
     },
     "sizes": [
       "42.5"
