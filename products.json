@@ -2936,11 +2936,11 @@
     "brand": "stone_island",
     "name": "Свитшот Stone Island",
     "description": "Очень классный материал, плотный и мягкий. С оригинальным патчем. Все бирки на месте. Размер по бирке: S. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 360.0,
+    "price_byn": 340.0,
     "prices": {
-      "BYN": 360.0,
-      "RUB": 10600,
-      "USD": 134,
+      "BYN": 340.0,
+      "RUB": 10100.0,
+      "USD": 127.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1
@@ -2948,7 +2948,13 @@
       "condition": "Отличное",
       "tag_size": "S",
       "actual_size_raw": "M",
-      "extra_photos_url": "https://t.me/mestniystore/12868"
+      "extra_photos_url": "https://t.me/mestniystore/12868",
+      "old_price": 360.0,
+      "old_prices": {
+        "BYN": 360.0,
+        "RUB": 10600.0,
+        "USD": 134.0
+      }
     },
     "sizes": [
       "M"
