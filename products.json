@@ -511,11 +511,11 @@
     "brand": "adidas",
     "name": "Кроссовки Adidas Spezial",
     "description": "Модель: adidas Spezial (черно-белая расцветка / Core Black & Cloud White). Материал верха: Качественная черная замша с деталями из белой кожи (три фирменные полоски и задник). Подошва: Медовая резиновая подошва (Gum Sole) с амортизирующей технологией adiPRENE (надпись видна в нижней части подошвы). Детали: Серебристая/золотая надпись «SPEZIAL» вдоль верхней полоски. Состояние: Отлчиное, есть следы после носок, без нюансов.",
-    "price_byn": 150.0,
+    "price_byn": 100.0,
     "prices": {
-      "BYN": 150.0,
-      "RUB": 4700,
-      "USD": 56,
+      "BYN": 100.0,
+      "RUB": 3400.0,
+      "USD": 37.0,
       "product_type": "stock",
       "size_stock": {
         "46": 1
@@ -523,7 +523,13 @@
       "condition": "Отличное",
       "tag_size": "46 / 29.5 СМ",
       "actual_size_raw": "29.5 CM",
-      "extra_photos_url": "https://t.me/mestniystoreshoes/32"
+      "extra_photos_url": "https://t.me/mestniystoreshoes/32",
+      "old_price": 150.0,
+      "old_prices": {
+        "BYN": 150.0,
+        "RUB": 4700.0,
+        "USD": 56.0
+      }
     },
     "sizes": [
       "46"
