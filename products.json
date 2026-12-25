@@ -3123,11 +3123,11 @@
     "brand": "stone_island",
     "name": "Куртка Stone Island Nylon Metal Watro - TC In Econyl Regenerated Nylon",
     "description": "Невероятно красивый материал, очень классный, красиво переливается на солнце. Размер по бирке: L. Состояние: Идеальное, с картонной подкладкой под патчем в комплекте, без каких - либо нюансов. Оригинал.",
-    "price_byn": 1300.0,
+    "price_byn": 1200.0,
     "prices": {
-      "BYN": 1300.0,
-      "RUB": 37100,
-      "USD": 486,
+      "BYN": 1200.0,
+      "RUB": 34300.0,
+      "USD": 439.0,
       "product_type": "stock",
       "size_stock": {
         "M-L": 1
@@ -3135,7 +3135,13 @@
       "condition": "Идеальное! ( в комплекте с подкладкой под патчем )",
       "tag_size": "L",
       "actual_size_raw": "M-L",
-      "extra_photos_url": "https://t.me/mestniystore/12996"
+      "extra_photos_url": "https://t.me/mestniystore/12996",
+      "old_price": 1300.0,
+      "old_prices": {
+        "BYN": 1300.0,
+        "RUB": 37100.0,
+        "USD": 486.0
+      }
     },
     "sizes": [
       "M-L"
