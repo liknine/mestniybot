@@ -603,11 +603,11 @@
     "brand": "nike",
     "name": "Кроссовки Nike Air Max 1",
     "description": "На фотографии представлена пара классических кроссовок Nike Air Max 1. Материалы и текстуры: Замша: Тёмно-бордовый / шоколадно-коричневый замшевый брызговик (mudguard) и фирменный логотип Swoosh. Фактурная кожа (Tumbled Leather): Ярко-оранжевые / красно-оранжевые боковые и пяточные накладки. Текстиль (Mesh): Белый дышащий сетчатый материал на носке и язычке. Подошва: Белая межподошва с видимым амортизирующим баллоном Air в пяточной части и тёмной резиновой подмёткой.",
-    "price_byn": 350.0,
+    "price_byn": 330.0,
     "prices": {
-      "BYN": 350.0,
-      "RUB": 10400,
-      "USD": 131,
+      "BYN": 330.0,
+      "RUB": 9800.0,
+      "USD": 123.0,
       "product_type": "stock",
       "size_stock": {
         "44": 1
@@ -615,7 +615,13 @@
       "condition": "Новое",
       "tag_size": "44 / 28 СМ",
       "actual_size_raw": "28 CM",
-      "extra_photos_url": "https://t.me/mestniystoreshoes/42"
+      "extra_photos_url": "https://t.me/mestniystoreshoes/42",
+      "old_price": 350.0,
+      "old_prices": {
+        "BYN": 350.0,
+        "RUB": 10400.0,
+        "USD": 131.0
+      }
     },
     "sizes": [
       "44"
