@@ -46,14 +46,20 @@
     "brand": "Eastpak",
     "name": "Сумка Eastpak",
     "description": "Описание вещи: Очень классная поясная сумка, довольно вместительная. Помимо основного кармана спереди, есть карман сзади. Абсолютно новая, в комплекте с этикетками. Все бирки на месте. Размер: 23 см ( ширина ) ; 15 см ( высота ). Состояние: Идеально, с этикетками. Оригинал.",
-    "price_byn": 55.0,
+    "price_byn": 30.0,
     "prices": {
-      "BYN": 55.0,
-      "RUB": 1900.0,
-      "USD": 20.0,
+      "BYN": 30.0,
+      "RUB": 1400.0,
+      "USD": 11.0,
       "product_type": "stock",
       "condition": "Отличное",
-      "extra_photos_url": "https://t.me/mestniystore/8760"
+      "extra_photos_url": "https://t.me/mestniystore/8760",
+      "old_price": 55.0,
+      "old_prices": {
+        "BYN": 55.0,
+        "RUB": 1900.0,
+        "USD": 20.0
+      }
     },
     "sizes": [
       "ONE SIZE"
