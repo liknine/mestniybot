@@ -3027,11 +3027,11 @@
     "brand": "cp_company",
     "name": "1/4 Зип C.P. Company",
     "description": "Приятный материал, плотный. На высоком горле. Все бирки на месте. Размер по бирке: М. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 280.0,
+    "price_byn": 250.0,
     "prices": {
-      "BYN": 280.0,
-      "RUB": 8400,
-      "USD": 104,
+      "BYN": 250.0,
+      "RUB": 7600.0,
+      "USD": 93.0,
       "product_type": "stock",
       "size_stock": {
         "M": 1
@@ -3039,7 +3039,13 @@
       "condition": "Отличное! ( линза в плёнке )",
       "tag_size": "M",
       "actual_size_raw": "M",
-      "extra_photos_url": "https://t.me/mestniystore/12921"
+      "extra_photos_url": "https://t.me/mestniystore/12921",
+      "old_price": 280.0,
+      "old_prices": {
+        "BYN": 280.0,
+        "RUB": 8400.0,
+        "USD": 104.0
+      }
     },
     "sizes": [
       "M"
