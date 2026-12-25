@@ -913,11 +913,11 @@
     "brand": "nike",
     "name": "Кроссовки Nike Air Force 1 Platform",
     "description": "На снимке запечатлена пара женских кроссовок Nike Air Force 1 PLT.AF.ORM (платформа). Основные характеристики с фото: Модель: Модификация классических Air Force 1 с увеличенной (платформенной) подошвой и обновленными линиями кроя. Материалы и цвет: Черный верх из фактурной (зернистой) кожи, черный логотип (свуш) и контрастная белая подошва.",
-    "price_byn": 120.0,
+    "price_byn": 100.0,
     "prices": {
-      "BYN": 120.0,
-      "RUB": 3900,
-      "USD": 44,
+      "BYN": 100.0,
+      "RUB": 3400.0,
+      "USD": 37.0,
       "product_type": "stock",
       "size_stock": {
         "40": 1
@@ -925,7 +925,13 @@
       "condition": "Отличное",
       "tag_size": "40 / 25.5 СМ",
       "actual_size_raw": "25.5 CM",
-      "extra_photos_url": "https://t.me/mestniystoreshoes/123"
+      "extra_photos_url": "https://t.me/mestniystoreshoes/123",
+      "old_price": 120.0,
+      "old_prices": {
+        "BYN": 120.0,
+        "RUB": 3900.0,
+        "USD": 44.0
+      }
     },
     "sizes": [
       "40"
