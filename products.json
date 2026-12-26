@@ -1391,11 +1391,11 @@
     "brand": "cp_company",
     "name": "Зип - Худи C.P. Company",
     "description": "Базовая, есть два кармана на груди, и надпись на верхушке капюшона. Размер по бирке: XXL. Состояние: Отличное, есть небольшие после носок, в виде небольших царапин на линзе, зашитый момент у замочка, нету шнурков, дальше без нюансов. Оригинал.",
-    "price_byn": 330.0,
+    "price_byn": 245.0,
     "prices": {
-      "BYN": 330.0,
-      "RUB": 9800,
-      "USD": 123,
+      "BYN": 245.0,
+      "RUB": 7400.0,
+      "USD": 91.0,
       "product_type": "stock",
       "size_stock": {
         "XL-XXL": 1
@@ -1403,7 +1403,13 @@
       "condition": "Отличное",
       "tag_size": "XXL",
       "actual_size_raw": "XL - XXL",
-      "extra_photos_url": "https://t.me/mestniystore/11702"
+      "extra_photos_url": "https://t.me/mestniystore/11702",
+      "old_price": 330.0,
+      "old_prices": {
+        "BYN": 330.0,
+        "RUB": 9800.0,
+        "USD": 123.0
+      }
     },
     "sizes": [
       "XL-XXL"
