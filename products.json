@@ -2993,52 +2993,6 @@
     "created_at": "2026-11-07T19:24:47.010026"
   },
   {
-    "id": 551,
-    "category_id": 6,
-    "brand": "stone_island",
-    "name": "Свитер Stone Island",
-    "description": "Очень классный, приятный материал. Нереально красивый цвет, очень сочный. Размер по бирке: М. С оригинальным патчем. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 500.0,
-    "prices": {
-      "BYN": 500.0,
-      "RUB": 14600.0,
-      "USD": 187.0,
-      "product_type": "stock",
-      "size_stock": {
-        "M": 1
-      },
-      "condition": "Отличное",
-      "tag_size": "M",
-      "actual_size_raw": "M",
-      "extra_photos_url": "https://t.me/mestniystore/12853",
-      "old_price": 550.0,
-      "old_prices": {
-        "BYN": 550.0,
-        "RUB": 16000.0,
-        "USD": 205.0
-      }
-    },
-    "sizes": [
-      "M"
-    ],
-    "size_stock": {
-      "M": 1
-    },
-    "stock": 1,
-    "product_type": "stock",
-    "section": "stock",
-    "condition": "Отличное",
-    "extra_photos_url": "https://t.me/mestniystore/12853",
-    "images": [
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_0be06d5c.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_2a6e0b78.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_e3a02a11.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_2a56a05b.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_85db0956.jpg"
-    ],
-    "created_at": "2026-11-12T11:30:00.100568"
-  },
-  {
     "id": 554,
     "category_id": 6,
     "brand": "stone_island",
