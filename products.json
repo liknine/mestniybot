@@ -4350,5 +4350,45 @@
       "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_f946e138.jpg"
     ],
     "created_at": "2026-12-27 12:49:47.694368"
+  },
+  {
+    "id": 606,
+    "category_id": 7,
+    "brand": "stone_island",
+    "name": "Штаны Stone Island Nylon Metal",
+    "description": "Очень классный, приятный материал, очень красиво переливается на свету. Спереди на кармана на замочках, один карман сзади на заклёпке. С оригинальным патчем. Размер по бирке W28. Состояние: Идеальное, без нюансов. Оригинал.",
+    "price_byn": 600.0,
+    "prices": {
+      "BYN": 600.0,
+      "RUB": 17400,
+      "USD": 224,
+      "product_type": "stock",
+      "size_stock": {
+        "S-M": 1
+      },
+      "condition": "Идеальное",
+      "tag_size": null,
+      "actual_size_raw": "S-M",
+      "extra_photos_url": "https://t.me/mestniystore/13194"
+    },
+    "sizes": [
+      "S-M"
+    ],
+    "size_stock": {
+      "S-M": 1
+    },
+    "stock": 1,
+    "product_type": "stock",
+    "section": "stock",
+    "condition": "Идеальное",
+    "extra_photos_url": "https://t.me/mestniystore/13194",
+    "images": [
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_349de5a3.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_373163e6.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_5cfe065e.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_54adeacb.jpg",
+      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_2562bcea.jpg"
+    ],
+    "created_at": "2026-12-27 13:35:04.631991"
   }
 ]
