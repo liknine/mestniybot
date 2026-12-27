@@ -1665,52 +1665,6 @@
     "created_at": "2026-09-26T06:20:47.331957"
   },
   {
-    "id": 408,
-    "category_id": 7,
-    "brand": "carhartt",
-    "name": "Джинсы Carhartt",
-    "description": "Светлая джинса. Имеют два кармана сзади. Три кармана спереди. Размер по бирке: 31. Состояние: Отличное, есть небольшие следы после носок, без нюансов. Оригинал.",
-    "price_byn": 90.0,
-    "prices": {
-      "BYN": 90.0,
-      "RUB": 3100.0,
-      "USD": 33.0,
-      "product_type": "stock",
-      "size_stock": {
-        "S-M": 1
-      },
-      "condition": "Отличное",
-      "tag_size": "31",
-      "actual_size_raw": "S - M",
-      "extra_photos_url": "https://t.me/mestniystore/12049",
-      "old_price": 120.0,
-      "old_prices": {
-        "BYN": 120.0,
-        "RUB": 3900.0,
-        "USD": 44.0
-      }
-    },
-    "sizes": [
-      "S-M"
-    ],
-    "size_stock": {
-      "S-M": 1
-    },
-    "stock": 1,
-    "product_type": "stock",
-    "section": "stock",
-    "condition": "Отличное",
-    "extra_photos_url": "https://t.me/mestniystore/12049",
-    "images": [
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_2b303907.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_c42fb377.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_26c2834e.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_c64aa3b6.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_62c904a9.jpg"
-    ],
-    "created_at": "2026-09-28T11:29:58.109435"
-  },
-  {
     "id": 430,
     "category_id": 10,
     "brand": "supreme",
