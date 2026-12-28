@@ -3744,52 +3744,6 @@
     "created_at": "2026-12-14T12:18:27.938636"
   },
   {
-    "id": 597,
-    "category_id": 2,
-    "brand": "stone_island",
-    "name": "Пуховик Stone Island Loom Woven Chambers R - Nylon Down Tc",
-    "description": "Очень красивый, классный материал, очень красиво блестит на свету. Очень крутая модель, высокое горло. С оригинальным патчем. Размер по бирке: M. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 930.0,
-    "prices": {
-      "BYN": 930.0,
-      "RUB": 26700.0,
-      "USD": 348.0,
-      "product_type": "stock",
-      "size_stock": {
-        "M": 1
-      },
-      "condition": "Отличное",
-      "tag_size": "M",
-      "actual_size_raw": "M",
-      "extra_photos_url": "https://t.me/mestniystore/13148",
-      "old_price": 1000.0,
-      "old_prices": {
-        "BYN": 1000.0,
-        "RUB": 28600.0,
-        "USD": 374.0
-      }
-    },
-    "sizes": [
-      "M"
-    ],
-    "size_stock": {
-      "M": 1
-    },
-    "stock": 1,
-    "product_type": "stock",
-    "section": "stock",
-    "condition": "Отличное",
-    "extra_photos_url": "https://t.me/mestniystore/13148",
-    "images": [
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_cabf87d6.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_59847a14.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_ba34d526.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_45e80e7d.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_37ada69f.jpg"
-    ],
-    "created_at": "2026-12-17T18:04:33.937336"
-  },
-  {
     "id": 598,
     "category_id": 6,
     "brand": "stone_island",
