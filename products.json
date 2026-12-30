@@ -3916,46 +3916,6 @@
     "created_at": "2026-12-27T11:40:33.504278"
   },
   {
-    "id": 603,
-    "category_id": 6,
-    "brand": "cp_company",
-    "name": "Худи C.P. Company",
-    "description": "Очень классный, приятный материал, плотный. Крутой дизайн за счёт резиновой надписи на капюшоне. С карманом спереди. Размер по бирке: XL. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 320.0,
-    "prices": {
-      "BYN": 320.0,
-      "RUB": 9500,
-      "USD": 119,
-      "product_type": "stock",
-      "size_stock": {
-        "XL": 1
-      },
-      "condition": "Отличное",
-      "tag_size": "XL",
-      "actual_size_raw": "XL",
-      "extra_photos_url": "https://t.me/mestniystore/13179"
-    },
-    "sizes": [
-      "XL"
-    ],
-    "size_stock": {
-      "XL": 1
-    },
-    "stock": 1,
-    "product_type": "stock",
-    "section": "stock",
-    "condition": "Отличное",
-    "extra_photos_url": "https://t.me/mestniystore/13179",
-    "images": [
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_b8abecd7.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_cef8fbd8.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_f1b5a8c2.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_8b6df6cc.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_0cab34b5.jpg"
-    ],
-    "created_at": "2026-12-27T11:44:51.557242"
-  },
-  {
     "id": 604,
     "category_id": 6,
     "brand": "stone_island",
