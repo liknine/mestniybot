@@ -3744,46 +3744,6 @@
     "created_at": "2026-12-26T08:33:20.775797"
   },
   {
-    "id": 602,
-    "category_id": 10,
-    "brand": "burberry",
-    "name": "Шарф Burberry",
-    "description": "Очень классный, приятный материал, мягкий и тёплый. Замеры: Длина: 160. Ширина: 32. Состояние: Отличное, без нюансов. Оригинал.",
-    "price_byn": 140.0,
-    "prices": {
-      "BYN": 140.0,
-      "RUB": 4500,
-      "USD": 52,
-      "product_type": "stock",
-      "size_stock": {
-        "ONE SIZE": 1
-      },
-      "condition": "Отличное",
-      "tag_size": "ONE SIZE ( 32x160 )",
-      "actual_size_raw": "32x160",
-      "extra_photos_url": "https://t.me/mestniystore/13174"
-    },
-    "sizes": [
-      "ONE SIZE"
-    ],
-    "size_stock": {
-      "ONE SIZE": 1
-    },
-    "stock": 1,
-    "product_type": "stock",
-    "section": "stock",
-    "condition": "Отличное",
-    "extra_photos_url": "https://t.me/mestniystore/13174",
-    "images": [
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_2e923a2e.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_56168f32.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_55358d10.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_b9cf513e.jpg",
-      "https://raw.githubusercontent.com/liknine/mestniybot/main/images/product_0_d2edaf5b.jpg"
-    ],
-    "created_at": "2026-12-27T11:40:33.504278"
-  },
-  {
     "id": 604,
     "category_id": 6,
     "brand": "stone_island",
